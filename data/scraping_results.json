@@ -4,14 +4,14 @@
     "sigla": "ESCOLAGOV",
     "nome": "Fundação Escola de Governo",
     "url_site": "",
-    "url_institucional": "",
+    "url_institucional": "https://www.escolagov.ms.gov.br/institucional/apresentacao/",
     "secretario": null,
     "missao": null,
     "competencias": [],
     "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "sem url_institucional"
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 6,
@@ -32,56 +32,142 @@
     "sigla": "CGP",
     "nome": "Coordenadoria Geral de Perícias de Mato Grosso do Sul",
     "url_site": "",
-    "url_institucional": "",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "sem url_institucional"
+    "url_institucional": "https://www.cgp.sejusp.ms.gov.br/a-coordenadoria-geral/",
+    "secretario": "Nelson Fermino Junior",
+    "missao": "Realizar Perícia Oficial de Natureza Criminal e Identificação Técnica, contribuindo com a Justiça, sob a égide dos Direitos Humanos e da cidadania.",
+    "competencias": [
+      "I - a realização, com exclusividade, no âmbito da Polícia Civil, por intermédio de seus Institutos, dos serviços técnico-científicos, destinados à execução dos exames de corpo de delito para comprovação da materialidade das infrações penais e de sua autoria, relacionados às perícias de criminalística, medicina legal, odontologia legal e identificação papiloscópica;",
+      "II - a organização e execução, com exclusividade, dos serviços de identificação civil e criminal;",
+      "III - o planejamento, a organização, o controle, a fiscalização, a correição e o aperfeiçoamento dos serviços de ordem técnica, funcional e administrativa das unidades operacionais e dos agentes que lhe são subordinados;",
+      "IV - o apoio e a colaboração com as autoridades do Poder Judiciário nas atividades de interesse da justiça;",
+      "V - a organização e a manutenção, no âmbito de sua atuação, de grupos de pesquisa científica para a realização de estudos e desenvolvimento de projetos que visem à atualização e ao aperfeiçoamento de seus procedimentos;",
+      "VI - a participação, no âmbito de sua competência, nas ações estratégicas à segurança pública e à garantia da cidadania;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "A Coordenadoria-Geral",
+        "tipo": "coordenadoria",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cgp.sejusp.ms.gov.br/a-coordenadoria-geral/"
+      },
+      {
+        "nome_unidade": "Coordenadoria de Apuração de Procedimentos, Orientação e Correição",
+        "tipo": "coordenadoria",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cgp.sejusp.ms.gov.br/unidade-administrativa/coordenadoria-de-apuracao-de-procedimentos-orientacao-e-correicao-capoc/"
+      },
+      {
+        "nome_unidade": "Departamento de Apoio às Unidades Regionais",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cgp.sejusp.ms.gov.br/unidade-administrativa/departamento-de-apoio-as-unidades-regionais-daur/"
+      },
+      {
+        "nome_unidade": "Departamento de Apoio Operacional",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cgp.sejusp.ms.gov.br/unidade-administrativa/departamento-de-apoio-operacional-dao/"
+      },
+      {
+        "nome_unidade": "Instituto de Análises Laboratoriais Forenses",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cgp.sejusp.ms.gov.br/unidade-administrativa/instituto-de-analises-laboratoriais-forenses-ialf/"
+      },
+      {
+        "nome_unidade": "Instituto de Criminalística Hercílio Macellaro",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cgp.sejusp.ms.gov.br/unidade-administrativa/instituto-de-criminalistica-hercilio-macellaro-ichm/"
+      },
+      {
+        "nome_unidade": "Instituto de Identificação Gonçalo Pereira",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cgp.sejusp.ms.gov.br/unidade-administrativa/instituto-de-identificacao-goncalo-pereira-iigp/"
+      },
+      {
+        "nome_unidade": "Instituto de Medicina e Odontologia Legal",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cgp.sejusp.ms.gov.br/unidade-administrativa/instituto-de-medicina-e-odontologia-legal-imol/"
+      },
+      {
+        "nome_unidade": "Serviços",
+        "tipo": "coordenadoria",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/cgpcoordenadoria-geral-de-pericias-de-mato-grosso-do-sul69/servicos"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 30,
     "sigla": "MSGAS",
     "nome": "Companhia de Gás do Estado de Mato Grosso do Sul",
     "url_site": "",
-    "url_institucional": "",
-    "secretario": null,
+    "url_institucional": "https://msgas.com.br/a-empresa/",
+    "secretario": "Distribuição e comercialização de gás e/ou subprodutos e derivados.",
     "missao": null,
     "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "sem url_institucional"
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Canal do Cliente",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "http://agenciavirtual.msgas.com.br/agenciavirtual/?_gl=1*d70nr1*_up*MQ..*_ga*MTY3Nzk4MjkuMTc1MzE5NzA4Mg..*_ga_MTSB176H56*czE3NTMxOTcwODEkbzEkZzAkdDE3NTMxOTcwODEkajYwJGwwJGgw"
+      },
+      {
+        "nome_unidade": "Canal do cliente",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "http://agenciavirtual.msgas.com.br/agenciavirtual/?_gl=1*d70nr1*_up*MQ..*_ga*MTY3Nzk4MjkuMTc1MzE5NzA4Mg..*_ga_MTSB176H56*czE3NTMxOTcwODEkbzEkZzAkdDE3NTMxOTcwODEkajYwJGwwJGgw"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 32,
     "sigla": "UEMS",
     "nome": "Universidade Estadual de Mato Grosso do Sul",
     "url_site": "",
-    "url_institucional": "",
+    "url_institucional": "https://www.uems.br/reitoria/reitoria/Historia-Missao",
     "secretario": null,
     "missao": null,
     "competencias": [],
     "estrutura_interna": [],
     "scraping_ok": false,
     "http_status": null,
-    "erro": "sem url_institucional"
+    "erro": "HTTPSConnectionPool(host='www.uems.br', port=443): Max retries exceeded with url: /reitoria/reitoria/Historia-Missao (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
   },
   {
     "id": 35,
     "sigla": "FUNDTUR",
     "nome": "Fundação de Turismo de Mato Grosso do Sul",
     "url_site": "",
-    "url_institucional": "",
-    "secretario": null,
-    "missao": null,
+    "url_institucional": "https://www.turismo.ms.gov.br/institucional/fundacao-de-turismo-de-ms/",
+    "secretario": "Governador do Estado de Mato Grosso do Sul",
+    "missao": "Fomentar o desenvolvimento responsável da atividade turística no Estado, por meio da implementação de políticas públicas efetivas e integração da gestão que posicionem o Turismo como um dos principais segmentos econômicos do Mato Grosso do Sul. Eduardo Riedel Marcelo Miranda Bruno Wendling Diego Garcia Santos Danielle Cardoso de Moura Samanta David da Silva Sheila Cafure Bolssonaro Janice Santana Rissato Débora Bordin Emanueli Ribeiro Flávia Neri de Moura Geancarlo de Lima Merighi Leonardo Ferreira Resende Edson Moroni Vicente Cardoso Marques Diego Garcia Santos Nara Leão de Matos Guimarães Danielle Cardoso de Moura Fabiana de Carvalho Lima Breno Amorim Cristiane Ferrari Juliana Mayara Queiroz Danielle Cardoso de Moura – Encarregado (Decreto Estadual n° 15.572/2020 e PORTARIA “P” FUNDTUR N. 015, DE 02 DE FEVEREIRO DE 2024) – Titular Telefone – (67) 3318-7677 E-mail – dmoura@fundtur.ms.gov.br Geancarlo de Lima Merighi – Suplente Telefone – (67) 3318-7670 E-mail – gmerighi@fundtur.ms.gov.br PABX: (67) 3318.7600 FAX: (67) 3318.7621 EMAIL: fturismo@fundtur.ms.gov.br Av. Afonso Pena, 7000 Parque das Nações Indígenas – Portal Guarani Campo Grande | MS CEP: 79031-010 Fundtur MS_relação de servidores com ramal S iga-nos nas redes sociais!",
     "competencias": [],
     "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "sem url_institucional"
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 36,
@@ -102,70 +188,384 @@
     "sigla": "SANESUL",
     "nome": "Empresa de Saneamento de Mato Grosso do Sul",
     "url_site": "",
-    "url_institucional": "",
+    "url_institucional": "https://www.sanesul.ms.gov.br/institucional",
     "secretario": null,
     "missao": null,
     "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "sem url_institucional"
+    "estrutura_interna": [
+      {
+        "nome_unidade": "AGÊNCIA VIRTUAL",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://agencia.sanesul.ms.gov.br/"
+      },
+      {
+        "nome_unidade": "LOCAIS DE ATENDIMENTO",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "http://agencia.sanesul.ms.gov.br/LocaisAtendimento"
+      },
+      {
+        "nome_unidade": "Agência virtual",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "http://agencia.sanesul.ms.gov.br"
+      },
+      {
+        "nome_unidade": "2ª via de Conta",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "http://agencia.sanesul.ms.gov.br"
+      },
+      {
+        "nome_unidade": "2ª VIA DA CONTA",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://agencia.sanesul.ms.gov.br/"
+      },
+      {
+        "nome_unidade": "CONSULTE SEUS DÉBITOS",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://agencia.sanesul.ms.gov.br/"
+      },
+      {
+        "nome_unidade": "DÉBITO AUTOMÁTICO",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://agencia.sanesul.ms.gov.br/Home/DebitoAutomatico"
+      },
+      {
+        "nome_unidade": "DESOBSTRUÇÃO DE ESGOTO",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://agencia.sanesul.ms.gov.br/Home/SolicitarServico?codigoServico=61600"
+      },
+      {
+        "nome_unidade": "FALTA D'ÁGUA",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://agencia.sanesul.ms.gov.br/Home/SolicitarServico?codigoServico=38600"
+      },
+      {
+        "nome_unidade": "INFORMAR VAZAMENTO",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://agencia.sanesul.ms.gov.br/Home/SolicitarServico?codigoServico=50930"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 61,
     "sigla": "SUGESP",
     "nome": "Superintendente de Gestão da Folha de Pagamento",
     "url_site": "",
-    "url_institucional": "",
-    "secretario": null,
+    "url_institucional": "https://www.sed.ms.gov.br/unidade-administrativa/superintendencia-de-gestao-de-pessoas/",
+    "secretario": "Funções",
     "missao": null,
     "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "sem url_institucional"
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Diretoria-Geral de Infraestrutura, Administração e Apoio Escolar",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/diretoria-geral-de-infraestrutura-administracao-e-apoio-escolar/"
+      },
+      {
+        "nome_unidade": "Superintendência de Administração",
+        "tipo": "superintendencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/superintendencia-de-administracao/"
+      },
+      {
+        "nome_unidade": "Superintendência de Desenvolvimento da Educação Básica",
+        "tipo": "superintendencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/superintendencia-de-desenvolvimento-da-educacao-basica/"
+      },
+      {
+        "nome_unidade": "Superintendência de Gestão e de Normas Educacionais",
+        "tipo": "superintendencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/superintendencia-de-gestao-e-de-normas-educacionais/"
+      },
+      {
+        "nome_unidade": "Superintendência de Gestão de Pessoas",
+        "tipo": "superintendencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/superintendencia-de-gestao-de-pessoas/"
+      },
+      {
+        "nome_unidade": "Superintendência de Informação e Tecnologia",
+        "tipo": "superintendencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/superintendencia-de-informacao-e-tecnologia/"
+      },
+      {
+        "nome_unidade": "Superintendência de Modalidades e Programas Educacionais",
+        "tipo": "superintendencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/superintendencia-de-modalidades-e-programas-educacionais/"
+      },
+      {
+        "nome_unidade": "Coordenadoria-Geral de Comunicação e Eventos",
+        "tipo": "coordenadoria",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/coordenadoria-geral-de-comunicacao-e-eventos/"
+      },
+      {
+        "nome_unidade": "Coordenadoria-Geral de Inteligência e Segurança Escolar",
+        "tipo": "coordenadoria",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/coordenadoria-geral-de-inteligencia-e-seguranca-escolar/"
+      },
+      {
+        "nome_unidade": "Coordenadoria-Geral de Gerenciamento de Crises, Riscos e Acidentes",
+        "tipo": "coordenadoria",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/coordenadoria-geral-de-gerenciamento-de-crises-riscos-e-acidentes/"
+      },
+      {
+        "nome_unidade": "Coordenadoria-Geral de Gestão de Documentos",
+        "tipo": "coordenadoria",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/coordenadoria-geral-de-gestao-de-documentos/"
+      },
+      {
+        "nome_unidade": "Coordenadoria-Geral de Planejamento e Avaliação Educacional",
+        "tipo": "coordenadoria",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/unidade-administrativa/coordenadoria-geral-de-planejamento-e-avaliacao-educacional/"
+      },
+      {
+        "nome_unidade": "Comissão de Sindicância e Processo Administrativo Disciplinar – CSPAD",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/orgaos_colegiados/comissao-de-sindicancia-e-processo-administrativo-disciplinar/"
+      },
+      {
+        "nome_unidade": "Comissão de Valorização dos Profissionais da Educação Básica – CVPEB",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/orgaos_colegiados/comissao-de-valorizacao-dos-profissionais-da-educacao-basica/"
+      },
+      {
+        "nome_unidade": "Conselho de Educação Escolar Indígena",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/orgaos_colegiados/conselho-de-educacao-escolar-indigena/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Acompanhamento e Controle Social do FUNDEB – CACS/FUNDEB",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/orgaos_colegiados/conselho-estadual-de-acompanhamento-e-controle-social-do-fundeb/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Alimentação Escolar – CAE MS",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/orgaos_colegiados/conselho-estadual-de-alimentacao-escolar/"
+      },
+      {
+        "nome_unidade": "Fórum Estadual de Educação de MS – FEEMS",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/orgaos_colegiados/forum-estadual-de-educacao-de-ms/"
+      },
+      {
+        "nome_unidade": "Fórum Estadual Permanente de Apoio à Formação Docente em MS – Fórum MS",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sed.ms.gov.br/orgaos_colegiados/forum-estadual-permanente-de-apoio-a-formacao-docente-em-ms/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 3,
     "sigla": "FADEB",
     "nome": "Fundação da Apoio e Desenvolvimento à Educação Básica",
     "url_site": "https://www.fadeb.ms.gov.br",
-    "url_institucional": "https://www.fadeb.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.fadeb.ms.gov.br/a-fundacao/",
+    "secretario": "Maria Cecilia Amendola da Motta",
+    "missao": "Promover o desenvolvimento humano e reduzir as desigualdades sociais por meio da educação.",
+    "competencias": [
+      "I - promover a articulação com instituições públicas e privadas e com instituições do terceiro setor para a execução de projetos e de programas que visem ao desenvolvimento da educação básica no Estado de Mato Grosso do Sul;",
+      "II - apoiar e fortalecer a atuação das Redes Estadual e Municipais de Ensino de Mato Grosso do Sul (MS), em iniciativas de amplo impacto que fomentem:",
+      "a) a equidade e a qualidade do ensino e da aprendizagem de estudantes;",
+      "b) o desenvolvimento da Educação Integral;",
+      "III - propiciar a participação dos estudantes em oficinas, cursos e eventos científicos para o aprimoramento de conhecimentos, possibilitando a inserção futura no mercado de trabalho;",
+      "IV - promover formação aos integrantes dos projetos e dos programas aplicados ao desenvolvimento da educação básica do Estado de Mato Grosso do Sul;",
+      "V - emitir e entregar certificados aos participantes de cursos após o seu término, desde que obtidas a frequência mínima e a nota exigida para cada curso."
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Diretoria de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fadeb.ms.gov.br/unidade-administrativa/diretoria-de-administracao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Planejamento",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fadeb.ms.gov.br/unidade-administrativa/diretoria-de-planejamento/"
+      },
+      {
+        "nome_unidade": "Conselho Administrativo",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fadeb.ms.gov.br/orgaos_colegiados/conselho-administrativo/"
+      },
+      {
+        "nome_unidade": "Conselho Consultivo",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fadeb.ms.gov.br/orgaos_colegiados/conselho-consultivo/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 4,
     "sigla": "CBMMS",
     "nome": "Corpo de Bombeiros Militar",
     "url_site": "https://www.bombeiros.ms.gov.br",
-    "url_institucional": "https://www.bombeiros.ms.gov.br/a-secretaria/",
+    "url_institucional": "https://www.bombeiros.ms.gov.br/historico/missao/",
     "secretario": null,
     "missao": null,
     "competencias": [],
     "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 5,
     "sigla": "AEM",
     "nome": "Agência Estadual de Metrologia de Mato Grosso do Sul",
     "url_site": "https://www.aem.ms.gov.br",
-    "url_institucional": "https://www.aem.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.aem.ms.gov.br/a-agencia/",
+    "secretario": "Marcos Henrique Derzi Wasilewski",
+    "missao": "Promover a metrologia e a vigilância de mercado como ferramentas essenciais para justa concorrência e a inovação tecnológica, contribuindo com a prosperidade econômica e o bem-estar da nossa sociedade.",
+    "competencias": [
+      "À Agência Estadual de Metrologia (AEMS), vinculada à Secretaria de Meio Ambiente, Desenvolvimento Econômico, Ciência e Tecnologia, compete:",
+      "I - implementar, nos limites geográficos do Estado de Mato Grosso do Sul, as atividades relacionadas com o controle metrológico e da Avaliação da Conformidade de produtos, processos e serviços, de acordo com a competência que lhe for delegada pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO);",
+      "II - atuar, como primeira instância, na apuração e decisão sobre a procedência ou não das autuações decorrentes de infrações cometidas, bem como os demais incidentes processuais e na aplicação das penalidades previstas aos infratores da legislação pertinente, das quais caberá recurso ao INMETRO;",
+      "III - efetuar a cobrança das taxas de serviços metrológicos que têm como fato gerador o exercício do poder de polícia administrativa na área de metrologia legal e avaliação da conformidade, de acordo com a tabela aprovada ou apropriação de custos, nos termos definidos pelo INMETRO;",
+      "IV - proceder a verificação inicial e subsequente, de instrumentos de medição e medidas materializadas;",
+      "V - fiscalizar os instrumentos de medição e medidas materializadas, os produtos pré-medidos aplicando as sanções cabíveis, no sentido de assegurar o seu uso correto e legal;",
+      "VI - autorizar e inspecionar as oficinas que executam consertos e ou manutenção de medidas materializadas e instrumentos de medição sobre as quais haja regulamentação, mantendo o respectivo cadastro;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "A Agência",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.aem.ms.gov.br/a-agencia/"
+      },
+      {
+        "nome_unidade": "Diretoria-Executiva",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.aem.ms.gov.br/unidade-administrativa/diretoria-executiva/"
+      },
+      {
+        "nome_unidade": "Diretoria de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.aem.ms.gov.br/unidade-administrativa/diretoria-de-administracao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Laboratórios",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.aem.ms.gov.br/unidade-administrativa/diretoria-de-laboratorios/"
+      },
+      {
+        "nome_unidade": "Diretoria Jurídica",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.aem.ms.gov.br/unidade-administrativa/diretoria-juridica/"
+      },
+      {
+        "nome_unidade": "Diretoria Técnica",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.aem.ms.gov.br/unidade-administrativa/diretoria-tecnica/"
+      },
+      {
+        "nome_unidade": "Conselho Administrativo",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.aem.ms.gov.br/orgaos_colegiados/conselho-administrativo/"
+      },
+      {
+        "nome_unidade": "Serviços",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/aemagencia-estadual-de-metrologia-de-mato-grosso-do-sul30/servicos"
+      },
+      {
+        "nome_unidade": "Transparência Administrativa",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.aem.ms.gov.br/a-agencia/transparencia-administrativa/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 7,
@@ -237,42 +637,199 @@
     "sigla": "PGEMS",
     "nome": "Procuradoria Geral do Estado de Mato Grosso do Sul",
     "url_site": "https://www.pge.ms.gov.br",
-    "url_institucional": "https://www.pge.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.pge.ms.gov.br/a-procuradoria-geral/",
+    "secretario": "Márcio André Batista de Arruda",
+    "missao": "Representar o Estado na defesa do interesse público com foco na legalidade, eficiência e probidade dos atos administrativos para viabilizar a implementação das políticas públicas em benefício da sociedade.",
+    "competencias": [
+      "A Procuradoria-Geral do Estado é instituição essencial à Administração Pública Estadual, cabendo aos Procuradores do Estado, em caráter exclusivo, a representação do Estado e a defesa dos seus direitos e interesses nas áreas judicial, extrajudicial e administrativa e, em especial:",
+      "- promover a cobrança da dívida ativa estadual e das decisões do Tribunal de Contas em favor da Fazenda Pública Estadual;",
+      "- propor ações discriminatórias e ação civil pública;",
+      "- propor ao Governador o oferecimento de ação de inconstitucionalidade de quaisquer normas, na forma na Constituição Federal, elaborando o correspondente instrumento;",
+      "- exercer as funções de consultoria e de assessoramento jurídico, de coordenação e supervisão técnico-jurídica do Poder Executivo e da administração indireta, bem como emitir pareceres normativos ou não, para fixar a interpretação administrativa na execução de leis ou de atos do Poder Executivo e fazer a exegese da Constituição Estadual e Federal;",
+      "- representar, judicial e extrajudicialmente, entidades de direito público integrantes da Administração Indireta do Poder Executivo Estadual."
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Procurador-Geral Adjunto do Consultivo",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/unidade-administrativa/procurador-geral-adjunto-do-consultivo/"
+      },
+      {
+        "nome_unidade": "Procurador-Geral Adjunto do Contencioso",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/unidade-administrativa/procurador-geral-adjunto-do-contencioso/"
+      },
+      {
+        "nome_unidade": "Corregedoria-Geral da PGE",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/unidade-administrativa/corregedoria-geral-da-procuradoria-geral-do-estado/"
+      },
+      {
+        "nome_unidade": "Câmara Técnica Permanente de Assuntos do Consultivo",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/orgaos_colegiados/camara-tecnica-permanente-de-assuntos-do-consultivo/"
+      },
+      {
+        "nome_unidade": "Comissão de Avaliação de Documento de Arquivo da PGE",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/orgaos_colegiados/comissao-de-avaliacao-de-documento-de-arquivo-da-procuradoria-geral-do-estado/"
+      },
+      {
+        "nome_unidade": "Comissão Local do Plano Plurianual 2024/2027",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/orgaos_colegiados/comissao-local-do-plano-plurianual-2024-2027/"
+      },
+      {
+        "nome_unidade": "Comitê de Governança da PGE",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/orgaos_colegiados/comite-de-governanca-da-procuradoria-geral-do-estado/"
+      },
+      {
+        "nome_unidade": "Comitê de Inteligência Artificial da PGE",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/orgaos_colegiados/comite-de-ia-da-pge-ms/"
+      },
+      {
+        "nome_unidade": "Comitê de Proteção de Dados Pessoais",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/orgaos_colegiados/comite-de-protecao-de-dados-pessoais/"
+      },
+      {
+        "nome_unidade": "Conselho Superior da PGE",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pge.ms.gov.br/orgaos_colegiados/conselho-superior-da-pge/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 9,
     "sigla": "FUNDECT",
     "nome": "Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia de Mato Grosso do Sul",
     "url_site": "https://www.fundect.ms.gov.br",
-    "url_institucional": "https://www.fundect.ms.gov.br/a-secretaria/",
+    "url_institucional": "https://www.fundect.ms.gov.br/institucional/sobre/",
     "secretario": null,
     "missao": null,
     "competencias": [],
     "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 10,
     "sigla": "AGEHAB",
     "nome": "Agência de Habitação Popular de Mato Grosso do Sul",
     "url_site": "https://www.agehab.ms.gov.br",
-    "url_institucional": "https://www.agehab.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.agehab.ms.gov.br/a-agencia/",
+    "secretario": "Maria do Carmo Avesani Lopez",
+    "missao": "Promover a habitação de interesse social em todo o Estado de Mato Grosso do Sul, mediante a construção de moradias, em especial para as classes menos favorecidas. Incentivar à melhoria da qualidade e ao aumento da produtividade no setor da habitação, visando gerar empregos diretos e indiretos agregados à construção civil no Estado. Promover estudos dos problemas de habitação popular e executar programas de construção de unidades habitacionais, para a diminuição do déficit habitacional do Estado, em especial para a população menos favorecida.",
+    "competencias": [
+      "I - a formulação da política habitacional do Estado, a definição das diretrizes, bem como o planejamento, a coordenação, o monitoramento e a execução dos programas e dos projetos urbanos e rurais de habitação e de regularização fundiária e edilícia de interesse social, em conjunto com a Secretaria de Estado de Infraestrutura e Logística;",
+      "II - a coordenação e a administração de programas de comercialização e a concessão de investimento social, com retorno ao fundo local de habitação social, de unidades habitacionais implementadas ou a serem implantadas por órgãos ou por entidades da Administração do Poder Executivo ou por entidades da sociedade civil sem fins lucrativos",
+      "III - o planejamento, a coordenação e o monitoramento de projetos sociais desenvolvidos juntamente com os empreendimentos habitacionais, visando a apoiar a comunidade na adaptação e na integração social e econômica no novo ambiente;",
+      "IV - a promoção de subsídio objetivando a viabilização de empreendimentos e de unidades habitacionais de interesse social, em conjunto com a Secretaria de Estado de Infraestrutura e Logística;",
+      "V - o fomento às ações do mercado imobiliário, objetivando o desenvolvimento das produções habitacionais, em conjunto com a Secretaria de Estado de Infraestrutura e Logística;",
+      "VI - a promoção de estudos, pesquisas e análise de indicadores habitacionais e de desenvolvimento urbano do Estado e dos municípios, visando à compreensão das características e das dinâmicas de crescimento, com objetivo de proporcionar uma intervenção adequada às necessidades habitacionais e urbanas dos municípios;",
+      "VII - a articulação e a integração da política de habitação com as demais políticas de desenvolvimento urbano, tais como, saneamento ambiental, transporte, trânsito e mobilidade urbana, em conjunto com a Secretaria de Estado de Infraestrutura e Logística;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "A Agência",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/a-agencia/"
+      },
+      {
+        "nome_unidade": "Diretoria-Executiva",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/unidade-administrativa/diretoria-executiva/"
+      },
+      {
+        "nome_unidade": "Diretoria de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/unidade-administrativa/diretoria-de-administracao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Gestão de Empreendimentos e de Regularização Fundiária",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/unidade-administrativa/diretoria-de-gestao-de-empreendimentos-e-de-regularizacao-fundiaria/"
+      },
+      {
+        "nome_unidade": "Diretoria de Planejamento e Fomento Habitacional",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/unidade-administrativa/diretoria-de-planejamento-e-fomento-habitacional/"
+      },
+      {
+        "nome_unidade": "Diretoria de Projetos e Implantação de Empreendimentos",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/unidade-administrativa/diretoria-de-projetos-e-implantacao-de-empreendimentos/"
+      },
+      {
+        "nome_unidade": "Conselho de Administração",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/orgaos_colegiados/conselho-de-administracao/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual das Cidades de Mato Grosso do Sul",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/orgaos_colegiados/conselho-estadual-das-cidades-de-mato-grosso-do-sul/"
+      },
+      {
+        "nome_unidade": "Conselho Gestor do Fundo de Habitação de Interesse Social",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agehab.ms.gov.br/orgaos_colegiados/conselho-gestor-do-fundo-de-habitacao-de-interesse-social/"
+      },
+      {
+        "nome_unidade": "Serviços",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/agehabagencia-de-habitacao-popular-de-mato-grosso-do-sul1/servicos"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 11,
@@ -428,14 +985,121 @@
     "sigla": "PCMS",
     "nome": "Polícia Civil de Mato Grosso do Sul",
     "url_site": "https://www.pc.ms.gov.br",
-    "url_institucional": "https://www.pc.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.pc.ms.gov.br/a-delegacia-geral/",
+    "secretario": "Dr. Lupérsio Degerone Lúcio",
+    "missao": "Temos como missão investigar de forma permanente fatos criminosos, visando a defesa do cidadão, para repressão da criminalidade com excelência, fornecendo as provas necessárias para a aplicação da justiça, cabendo-lhe ainda a preservação da ordem e segurança pública, da incolumidade das pessoas e do patrimônio, bem como concorrer na execução de outras políticas de defesa social.",
+    "competencias": [
+      "I - formalizar, com exclusividade, o inquérito policial, o termo circunstanciado de ocorrência e outros procedimentos apuratórios das infrações administrativas e criminais;",
+      "II - realizar ações de inteligência destinadas a instrumentar o exercício de polícia judiciária e de apuração de infrações penais, na esfera de sua competência, observados os direitos e garantias individuais;",
+      "III - realizar coleta, busca, estatística e análise de dados de interesse policial, destinados a orientar o planejamento e a execução de suas atribuições;",
+      "IV - organizar, executar e manter os serviços de registro, cadastro, controle e fiscalização de armas, munições e explosivos, bem como expedir licença para as respectivas aquisições e portes, na forma da legislação pertinente;",
+      "V - manter, nos inquéritos policiais e nos termos da lei, o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade;",
+      "VI - zelar pela ordem e segurança pública, promovendo ou participando de medidas de proteção à sociedade e aos indivíduos;",
+      "VII - atender às requisições do Poder Judiciário e do Ministério Público, cumprir mandado de prisão e os de busca e apreensão, e fornecer informações necessárias à instrução do processo criminal;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Academia de Polícia Civil",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/academia-de-policia-civil/"
+      },
+      {
+        "nome_unidade": "Corregedoria-Geral da Polícia Civil",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/corregedoria-geral-da-policia-civil/"
+      },
+      {
+        "nome_unidade": "Ouvidoria da Polícia Civil",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/ouvidoria-da-policia-civil/"
+      },
+      {
+        "nome_unidade": "Departamento de Inteligência Policial",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-inteligencia-policial/"
+      },
+      {
+        "nome_unidade": "Departamento de Gestão de Pessoal",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-gestao-de-pessoal/"
+      },
+      {
+        "nome_unidade": "Departamento de Polícia Especializada",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-policia-especializada/"
+      },
+      {
+        "nome_unidade": "Departamento de Polícia da Capital",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-policia-da-capital/"
+      },
+      {
+        "nome_unidade": "Departamento de Polícia do Interior",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-policia-do-interior/"
+      },
+      {
+        "nome_unidade": "Departamento de Recursos e Apoio Policial",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-recursos-e-apoio-policial/"
+      },
+      {
+        "nome_unidade": "Departamento de Repressão à Corrupção e ao Crime Organizado",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-repressao-a-corrupcao-e-ao-crime-organizado/"
+      },
+      {
+        "nome_unidade": "Conselho de Ensino da Academia da Polícia Civil",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/orgaos_colegiados/conselho-de-ensino-da-academia-da-policia-civil/"
+      },
+      {
+        "nome_unidade": "Conselho Superior da Polícia",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/orgaos_colegiados/conselho-superior-da-policia/"
+      },
+      {
+        "nome_unidade": "Ouvidoria-Geral da Polícia Civil",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/ouvidoria-da-policia-civil/"
+      },
+      {
+        "nome_unidade": "Departamento de Gestão de Pessoas",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-gestao-de-pessoal/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 14,
@@ -485,14 +1149,86 @@
     "sigla": "FCMS",
     "nome": "Fundação de Cultura de Mato Grosso do Sul",
     "url_site": "https://www.fundacaodecultura.ms.gov.br",
-    "url_institucional": "https://www.fundacaodecultura.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.fundacaodecultura.ms.gov.br/a-fundacao/",
+    "secretario": "Eduardo Mendes Pinto",
+    "missao": "Nossa missão é apoiar projetos culturais por meio de editais públicos, com o servço de investimento em projetos de produção cultural sul-mato-grossense em suas mais diversas manifestações, priorizando a circulação das artes por todas as regiões do estado como forma de ampliar o acesso do público e estimular a produção regional com recursos financeiros do Fundo de Investimentos Culturais – FIC ou da Administração Indireta. Temos também a disponibilização de consulta e pesquisa no acervo de livros de artes visuais da biblioteca pública do Museu de Arte Contemporânea com uma média de 6 mil exemplares de obras específicas em artes plásticas. Comercialização de peças de artesanato regional expostas na casa do artesão como referência cultural de MS. Disponobilizamos consulta local de obras raras e empréstimo de livros do acervo de 44 mil publicações dentre periódicos e livros na Biblioteca Dr. Isaías Paim. Registro e confecção da carteira profissional do artesão. Visitação e consulta a fotografias, filmes, vídeos, cartazes, discos de vinil e registros sonoros e visuais do acervo do Museu da Imagem e do Som (MIS). Visitação e contemplação de obras plásticas de arte contemporânea do acervo do Museu de Arte Contemporânea.",
+    "competencias": [
+      "À Fundação de Cultura de Mato Grosso do Sul (FCMS) compete:",
+      "I - formular as políticas estaduais, o plano estadual, os programas e ações para o turismo;",
+      "II - fomentar, incentivar e promover o desenvolvimento do turismo no Estado;",
+      "III - orientar e apoiar os municípios em relação ao planejamento, monitoramento e ao desenvolvimento turístico local;",
+      "IV - identificar, selecionar e divulgar oportunidades de investimentos na área do turismo no território estadual;",
+      "V - coletar, organizar e produzir dados e informações sobre a demanda e a oferta turística do Estado;",
+      "VI - executar outras atividades que lhe forem atribuídas na área de sua atuação, por lei, regulamento ou estatuto."
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Diretoria de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/unidade-administrativa/diretoria-de-administracao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Artesanato, Design e Moda",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/unidade-administrativa/diretoria-de-artesanato-design-e-moda/"
+      },
+      {
+        "nome_unidade": "Diretoria de Desenvolvimento e Difusão de Programas Culturais",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/unidade-administrativa/diretoria-de-desenvolvimento-e-difusao-de-programas-culturais/"
+      },
+      {
+        "nome_unidade": "Diretoria de Memória e Patrimônio Cultural",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/unidade-administrativa/diretoria-de-memoria-e-patrimonio-cultural/"
+      },
+      {
+        "nome_unidade": "Diretoria de Planejamento, Convênios, Projetos e Parcerias",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/unidade-administrativa/diretoria-de-planejamento-convenios-projetos-e-parcerias/"
+      },
+      {
+        "nome_unidade": "Conselho Administrativo",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/orgaos_colegiados/conselho-administrativo/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Políticas Culturais",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/orgaos_colegiados/conselho-estadual-de-politicas-culturais/"
+      },
+      {
+        "nome_unidade": "Fórum Estadual de Cultura de Mato Grosso do Sul",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/orgaos_colegiados/forum-estadual-de-cultura-de-mato-grosso-do-sul/"
+      },
+      {
+        "nome_unidade": "Diretoria de Planejamento, Convênios",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.fundacaodecultura.ms.gov.br/unidade-administrativa/diretoria-de-planejamento-convenios-projetos-e-parcerias/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 16,
@@ -551,56 +1287,310 @@
     "sigla": "AGEPEN",
     "nome": "Agência Estadual de Administração do Sistema Penitenciário",
     "url_site": "https://www.agepen.ms.gov.br",
-    "url_institucional": "https://www.agepen.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.agepen.ms.gov.br/a-agencia/",
+    "secretario": "Rodrigo Rossi Maiorchini",
+    "missao": "Administrar o sistema penitenciário estadual, assegurar a custódia das pessoas privadas de liberdade e/ou monitoradas eletronicamente; executar as penas nos diversos regimes e promover condições para a harmônica integração social do condenado e do internado.",
+    "competencias": [
+      "d) da Agência Estadual de Administração do Sistema Penitenciário:",
+      "1. a reeducação do interno e a promoção da sua capacitação profissional, de acordo com diagnóstico da personalidade para esses fins;",
+      "2. o desenvolvimento de ações de assistência social e judiciária aos internos e às suas famílias;",
+      "3. a proposição e a execução da política penitenciária do Estado e a coordenação, o controle e a administração dos estabelecimentos prisionais do Estado;",
+      "4. a guarda externa dos presídios, por intermédio da Polícia Penal;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "A Agência",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/a-agencia/"
+      },
+      {
+        "nome_unidade": "Diretoria-Geral da Polícia Penal",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/unidade-administrativa/diretoria-geral-da-policia-penal/"
+      },
+      {
+        "nome_unidade": "Diretoria de Administração e Finanças",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/unidade-administrativa/diretoria-de-administracao-e-financas/"
+      },
+      {
+        "nome_unidade": "Diretoria de Assistência Penitenciária",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/unidade-administrativa/diretoria-de-assistencia-penitenciaria/"
+      },
+      {
+        "nome_unidade": "Diretoria de Operações",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/unidade-administrativa/diretoria-de-operacoes/"
+      },
+      {
+        "nome_unidade": "Corregedoria-Geral",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/unidade-administrativa/corregedoria-geral/"
+      },
+      {
+        "nome_unidade": "Escola Penitenciária",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/unidade-administrativa/escola-penitenciaria/"
+      },
+      {
+        "nome_unidade": "Conselho de Administração Penitenciária – CAP",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/orgaos_colegiados/conselho-de-administracao-penitenciaria/"
+      },
+      {
+        "nome_unidade": "Conselho de Fiscalização do Fundo Penitenciário Estadual – FUNPES",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/orgaos_colegiados/conselho-de-fiscalizacao-do-fundo-penitenciario-estadual-funpes/"
+      },
+      {
+        "nome_unidade": "Conselho Penitenciário Estadual – CPE",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sejusp.ms.gov.br/orgaos_colegiados/conselho-penitenciario-estadual-cpe/"
+      },
+      {
+        "nome_unidade": "Serviços",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/agepenagencia-estadual-de-administracao-do-sistema-penitenciario167/servicos"
+      },
+      {
+        "nome_unidade": "Galeria de Ex-Diretores",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/a-agencia/galeria-de-ex-diretores/"
+      },
+      {
+        "nome_unidade": "Símbolos",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agepen.ms.gov.br/a-agencia/simbolos/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 18,
     "sigla": "FUNDESPORTE",
     "nome": "Fundação de Desporto e Lazer de Mato Grosso do Sul",
     "url_site": "https://www.fundesporte.ms.gov.br",
-    "url_institucional": "https://www.fundesporte.ms.gov.br/a-secretaria/",
+    "url_institucional": "https://www.fundesporte.ms.gov.br/quem-somos/a-fundacao/",
     "secretario": null,
     "missao": null,
     "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Manual – Logo Governo MS",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://agenciadenoticias.ms.gov.br/identidade-visual/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 20,
     "sigla": "FUNTRAB",
     "nome": "Fundação de Trabalho de Mato Grosso do Sul",
     "url_site": "https://www.funtrab.ms.gov.br",
-    "url_institucional": "https://www.funtrab.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.funtrab.ms.gov.br/a-fundacao/",
+    "secretario": "Marina Hojaij Carvalho Dobashi",
+    "missao": "Combater o desemprego e promover a proteção social do trabalhador com base nas políticas nacionais e estaduais de inclusão social, com ênfase nos vetores: intersetorialidade, responsabilidade social corporativa, cidadania e Economia Solidária, de modo a contribuir para o desenvolvimento sustentável sul-mato-grossense e para o estabelecimento de uma sociedade mais igualitária",
+    "competencias": [
+      "I - planejar, coordenar e executar as atividades da política pública do trabalho, por meio de ações de geração de trabalho, emprego e renda;",
+      "II - promover a intermediação de mão-de-obra, a orientação trabalhista, a formação e a qualificação profissional;",
+      "III - realizar estudos e pesquisas sobre o mercado de trabalho, orientação profissional e microcrédito;",
+      "IV - implementar programas de microcrédito produtivo e orientado;",
+      "V - implementar programas de assistência para o desenvolvimento de microempreendimentos individuais ou coletivos, cooperativas ou formas associativas de produção ou de trabalho, visando à geração de trabalho, emprego e renda;",
+      "VI - desenvolver ações de trabalho e renda em conjunto com a área de microcrédito produtivo e orientado;",
+      "VII - desenvolver ações voltadas para atendimento ao público prioritário, em situação de vulnerabilidade social, visando à qualificação social e profissional, bem como a inserção no mercado de trabalho;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Diretoria de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.funtrab.ms.gov.br/unidade-administrativa/diretoria-de-administracao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Microcrédito, Economia Solidária e Fomento ao Empreendedorismo",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.funtrab.ms.gov.br/unidade-administrativa/diretoria-de-microcredito-economia-solidaria-e-fomento-ao-empreendedorismo/"
+      },
+      {
+        "nome_unidade": "Diretoria de Qualificação Profissional",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.funtrab.ms.gov.br/unidade-administrativa/diretoria-de-qualificacao-profissional/"
+      },
+      {
+        "nome_unidade": "Diretoria de Relações de Emprego e Atendimento ao Trabalhador",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.funtrab.ms.gov.br/unidade-administrativa/diretoria-de-relacoes-de-emprego-e-atendimento-ao-trabalhador/"
+      },
+      {
+        "nome_unidade": "Conselho Administrativo",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.funtrab.ms.gov.br/orgaos_colegiados/conselho-administrativo/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual do Trabalho, Emprego e Renda",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.funtrab.ms.gov.br/orgaos_colegiados/conselho-estadual-do-trabalho-emprego-e-renda/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 21,
     "sigla": "CGEMS",
     "nome": "Controladoria Geral do Estado de Mato Grosso do Sul",
     "url_site": "https://www.cge.ms.gov.br",
-    "url_institucional": "https://www.cge.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.cge.ms.gov.br/a-controladoria-geral/",
+    "secretario": "Carlos Eduardo Girão de Arruda",
+    "missao": "Exercer o controle interno governamental, contribuindo para o aperfeiçoamento da gestão pública, promovendo efetividade das políticas públicas, ambiente ético e íntegro, transparência e participação social.",
+    "competencias": [
+      "A Controladoria-Geral do Estado (CGE) é uma instituição permanente essencial e Órgão Central do Sistema de Controle Interno do Poder Executivo Estadual, que tem por finalidade prestar assistência direta e imediata ao Governador do Estado, no desempenho de suas atribuições quanto aos assuntos e às providências no âmbito do Poder Executivo Estadual, relativos:",
+      "À defesa do patrimônio público; À auditoria governamental; Às atividades de corregedoria; Às atividades de ouvidoria; À prevenção da corrupção, erros e de desperdícios; Ao incremento da transparência pública da gestão da Administração Pública Estadual e ao controle social; Ao fomento das boas práticas de governança pública.",
+      "São funções básicas da Controladoria-Geral do Estado as atividades de auditoria governamental, de correição e de ouvidoria; condução à transparência pública e ao controle social e apoio ao controle externo na sua missão institucional.",
+      "Competências - Lei Complementar nº 230, de 09 de dezembro de 2016 ."
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Auditoria-Geral do Estado",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/unidade-administrativa/auditoria-geral-do-estado/"
+      },
+      {
+        "nome_unidade": "Corregedoria-Geral do Estado",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/unidade-administrativa/corregedoria-geral-do-estado/"
+      },
+      {
+        "nome_unidade": "Diretoria-Geral de Governança e Compliance",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/unidade-administrativa/diretoria-geral-de-governanca-e-compliance/"
+      },
+      {
+        "nome_unidade": "Ouvidoria-Geral do Estado",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/unidade-administrativa/ouvidoria-geral-do-estado/"
+      },
+      {
+        "nome_unidade": "Comissão de Ética",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/comissao-de-etica/"
+      },
+      {
+        "nome_unidade": "Comissão de Inventário de Bens Móveis",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/comissao-de-inventario-de-bens-moveis/"
+      },
+      {
+        "nome_unidade": "Comissão Local do Plano Plurianual 2024/2027",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/comissao-local-do-plano-plurianual-2024-2027/"
+      },
+      {
+        "nome_unidade": "Comitê de Aplicação do Modelo de Excelência em Gestão das Transferências da União MEG-TR",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/comite-de-aplicacao-do-modelo-de-excelencia-em-gestao-das-transferencias-da-uniao-meg-tr/"
+      },
+      {
+        "nome_unidade": "Comitê de Implementação do Sistema de Gestão da Qualidade – CSGQ",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/comite-de-implementacao-do-sistema-de-gestao-da-qualidade-csgq/"
+      },
+      {
+        "nome_unidade": "Comitê Gestor do Modelo de Capacidade de Auditoria Interna – CGIA-CM",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/comite-gestor-do-modelo-de-capacidade-de-auditoria-interna-cgia-cm/"
+      },
+      {
+        "nome_unidade": "Comitê Permanente de Proteção de Dados Pessoais  – CPPDP",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/comite-permanente-de-protecao-de-dados-pessoais-cppdp/"
+      },
+      {
+        "nome_unidade": "Conselho de Usuários",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/conselho-de-usuarios/"
+      },
+      {
+        "nome_unidade": "Conselho Superior de Controle Interno",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.cge.ms.gov.br/orgaos_colegiados/conselho-superior-de-controle-interno/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 22,
@@ -1078,42 +2068,252 @@
     "sigla": "JUCEMS",
     "nome": "Junta Comercial do Estado de Mato Grosso do Sul",
     "url_site": "https://www.jucems.ms.gov.br",
-    "url_institucional": "https://www.jucems.ms.gov.br/a-secretaria/",
+    "url_institucional": "https://www.jucems.ms.gov.br/a-jucems/",
     "secretario": null,
     "missao": null,
     "competencias": [],
     "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 26,
     "sigla": "DETRAN",
     "nome": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
     "url_site": "https://www.detran.ms.gov.br",
-    "url_institucional": "https://www.detran.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.detran.ms.gov.br/o-departamento/",
+    "secretario": "Rudel Espíndola Trindade Júnior",
+    "missao": "É de responsabilidade do Departamento, dar prioridade em suas ações em defesa da vida, incluindo a preservação da saúde e do meio ambiente. Para isso, o Detran-MS conta com a Diretoria de Educação para o Trânsito que desenvolve atividades de conscientização voltadas não apenas para condutores, mas também para crianças em idade escolar, prevendo cidadãos educados e bem intencionados nas vias urbanas. Atualmente, o Departamento de Trânsito de Mato Grosso do Sul possui pontos de atendimentos ao cidadão nas 79 cidades do Estado, com sede localizada na Capital. Em Campo Grande com 13 unidades unidades de atendimento, sendo 4 delas para atendimentos exclusivos aos despachantes, Centro de Formação de Condutores, e duas nos pátios de apreensão.",
+    "competencias": [
+      "I - cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito das respectivas atribuições, entre outras que lhe forem conferidas;",
+      "II - realizar, fiscalizar e controlar o processo de formação, de aperfeiçoamento, de reciclagem e de suspensão de condutores, além de expedir e de cassar Licença de Aprendizagem, Permissão para Dirigir e Carteira Nacional de Habilitação, mediante delegação do órgão máximo executivo de trânsito da União;",
+      "III - vistoriar, inspecionar as condições de segurança veicular, registrar, emplacar e licenciar veículos, com a expedição dos Certificados de Registro de Veículo e de Licenciamento Anual, mediante delegação do órgão máximo executivo de trânsito da União;",
+      "IV - estabelecer, juntamente às Polícias Militares, as diretrizes para o policiamento ostensivo de trânsito;",
+      "V - executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas cabíveis pelas infrações previstas na legislação de trânsito de competência de outros órgãos e entidades executivas de trânsito e rodoviária, mediante convênio, no exercício regular do Poder de Polícia de Trânsito;",
+      "VI - aplicar as penalidades por infrações, de sua competência, previstas na legislação de trânsito, e de competência de outros órgãos e entidades de trânsito e rodoviário, mediante instrumento próprio para esse fim, notificando os infratores e arrecadando as multas que aplicar;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "O Departamento",
+        "tipo": "departamento",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/o-departamento/"
+      },
+      {
+        "nome_unidade": "Corregedoria de Trânsito",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/corregedoria-de-transito/"
+      },
+      {
+        "nome_unidade": "Diretoria de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/diretoria-de-administracao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Educação para o Trânsito",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/diretoria-de-educacao-para-o-transito/"
+      },
+      {
+        "nome_unidade": "Diretoria de Engenharia",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/diretoria-de-engenharia/"
+      },
+      {
+        "nome_unidade": "Diretoria de Habilitação",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/diretoria-de-habilitacao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Registro e Controle de Veículos",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/diretoria-de-registro-e-controle-de-veiculos/"
+      },
+      {
+        "nome_unidade": "Diretoria de Tecnologia da Informação, Comunicação e Inovação",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/diretoria-de-tecnologia-da-informacao-comunicacao-e-inovacao/"
+      },
+      {
+        "nome_unidade": "Gerência Especial de Fiscalização e Patrulhamento Viário",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/gerencia-especial-de-fiscalizacao-e-patrulhamento-viario/"
+      },
+      {
+        "nome_unidade": "Gerência Especial de Penalidades e Coordenação do RENAINF",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/unidade-administrativa/gerencia-especial-de-penalidades-e-coordenacao-do-renainf/"
+      },
+      {
+        "nome_unidade": "Conselho de Administração",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/orgaos_colegiados/conselho-de-administracao/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Trânsito",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.sejusp.ms.gov.br/orgaos_colegiados/conselho-estadual-de-transito-cetran/"
+      },
+      {
+        "nome_unidade": "Junta Administrativa de Recursos de Infração de Trânsito",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.detran.ms.gov.br/orgaos_colegiados/junta-administrativa-de-recursos-de-infracao-de-transito/"
+      },
+      {
+        "nome_unidade": "Serviços",
+        "tipo": "departamento",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/detrandepartamento-estadual-de-transito-de-mato-grosso-do-sul151/8"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 27,
     "sigla": "AGEMS",
     "nome": "Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul",
     "url_site": "https://www.agems.ms.gov.br",
-    "url_institucional": "https://www.agems.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.agems.ms.gov.br/a-agencia/",
+    "secretario": "Carlos Alberto de Assis",
+    "missao": "Servir à sociedade por meio da excelência dos serviços públicos delegados e contribuir com o desenvolvimento sustentável do Estado de Mato Grosso do Sul",
+    "competencias": [
+      "À Agência de Regulação de Serviços Públicos de Mato Grosso do Sul (AGEMS), autarquia de regime especial vinculada à Secretaria de Estado de Governo e Gestão Estratégica, compete, observada a legislação específica:",
+      "I - o exercício do poder de regulação, normatização, controle e fiscalização dos serviços públicos delegados, nos termos da lei específica;",
+      "II - a realização de ações fiscalizadoras para a preservação da eficiência dos serviços públicos delegados, visando a propiciar condições de regularidade, continuidade, segurança, atualidade, universalidade e a estabilidade nas relações entre o poder concedente, as entidades reguladas e os usuários;",
+      "III - a promoção de ações visando a assegurar a prestação de serviços públicos delegados aos usuários, de forma adequada e em condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade nas suas tarifas."
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "A Agência",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/a-agencia/"
+      },
+      {
+        "nome_unidade": "Diretoria de Inovação, Relações Institucionais e Serviços Correlatos",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/unidade-administrativa/diretoria-de-inovacao-relacoes-institucionais-e-servicos-correlatos/"
+      },
+      {
+        "nome_unidade": "Diretoria de Regulação e Fiscalização – Gás Canalizado, Energia e Mineração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/unidade-administrativa/diretoria-de-regulacao-e-fiscalizacao-gas-canalizado-energia-e-mineracao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Regulação e Fiscalização – Saneamento Básico e Resíduos Sólidos",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/unidade-administrativa/diretoria-de-regulacao-e-fiscalizacao-saneamento-basico-e-residuos-solidos/"
+      },
+      {
+        "nome_unidade": "Diretoria de Regulação e Fiscalização – Transportes, Rodovias, Ferrovias, Portos e Aeroportos",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/unidade-administrativa/diretoria-de-regulacao-e-fiscalizacao-transportes-rodovias-ferrovias-portos-e-aeroportos/"
+      },
+      {
+        "nome_unidade": "Superintendência de Administração e Finanças",
+        "tipo": "superintendencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/unidade-administrativa/superintendencia-de-administracao-e-financas/"
+      },
+      {
+        "nome_unidade": "Câmara de Julgamento",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/orgaos_colegiados/camara-de-julgamento/"
+      },
+      {
+        "nome_unidade": "Comitê Estadual de Serviços Públicos",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/orgaos_colegiados/comite-estadual-de-servicos-publicos/"
+      },
+      {
+        "nome_unidade": "Conselho de Orientação",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/orgaos_colegiados/conselho-de-orientacao/"
+      },
+      {
+        "nome_unidade": "Diretoria-Executiva",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/orgaos_colegiados/diretoria-executiva/"
+      },
+      {
+        "nome_unidade": "Serviços",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/agemsagencia-estadual-de-regulacao-de-servicos-publicos-de-mato-grosso-do-sul9/servicos"
+      },
+      {
+        "nome_unidade": "Diretoria de Regulação e Fiscalização - Gás Canalizado, Energia e Mineração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/unidade-administrativa/diretoria-de-regularizacao-e-fiscalizacao-gas-canalizado-energia-e-mineracao/"
+      },
+      {
+        "nome_unidade": "Diretoria de Regulação e Fiscalização - Saneamento Básico e Resíduos Sólidos",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/unidade-administrativa/diretoria-de-regularizacao-e-fiscalizacao-saneamento-basico-e-residuos-solidos/"
+      },
+      {
+        "nome_unidade": "Diretoria de Regulação e Fiscalização - Transportes, Rodovias, Ferrovias, Portos e Aeroportos",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agems.ms.gov.br/unidade-administrativa/diretoria-de-regularizacao-e-fiscalizacao-transportes-rodovias-ferrovias-portos-e-aeroportos/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 28,
@@ -1200,14 +2400,22 @@
     "sigla": "AGEPREV",
     "nome": "Agência de Previdência Social de Mato Grosso do Sul",
     "url_site": "https://www.ageprev.ms.gov.br",
-    "url_institucional": "https://www.ageprev.ms.gov.br/a-secretaria/",
+    "url_institucional": "https://www.ageprev.ms.gov.br/institucional/organograma/",
     "secretario": null,
     "missao": null,
     "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Carta de Serviços",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/ageprevagencia-de-previdencia-social-de-mato-grosso-do-sul65/servicos"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 31,
@@ -1356,42 +2564,380 @@
     "sigla": "PMMS",
     "nome": "Polícia Militar de Mato Grosso do Sul",
     "url_site": "https://www.pm.ms.gov.br",
-    "url_institucional": "https://www.pm.ms.gov.br/a-secretaria/",
-    "secretario": null,
+    "url_institucional": "https://www.pm.ms.gov.br/historico/",
+    "secretario": "Mulheres que Fizeram História na PMMS",
     "missao": null,
     "competencias": [],
     "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 34,
     "sigla": "AGRAER",
     "nome": "Agência de Desenvolvimento Agrário e Extensão Rural de Mato Grosso do Sul",
     "url_site": "https://www.agraer.ms.gov.br",
-    "url_institucional": "https://www.agraer.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.agraer.ms.gov.br/a-agencia/",
+    "secretario": "Fernando Luiz Nascimento",
+    "missao": "Promover e gerir políticas públicas e ações de assistência técnica, extensão rural, pesquisa agropecuária, abastecimento, regularização fundiária, gestão territorial e cartográfica, com foco na promoção do desenvolvimento agrário sustentável, fortalecimento da agricultura familiar, geração de renda e inclusão social no campo.",
+    "competencias": [
+      "I - a elaboração da proposta orçamentária anual da AGRAER e a formulação dos programas de investimentos, observadas as prioridades determinadas pelos estudos técnico-econômicos e as diretrizes políticas do Governo do Estado;",
+      "II - a capacitação das famílias rurais sobre o valor nutricional e o aproveitamento racional dos alimentos, introduzindo técnicas diversificadas que visem à sua qualidade e ao seu baixo custo;",
+      "III - o estímulo e a motivação das famílias rurais para as práticas de saúde preventiva, informando-as sobre as causas, os sintomas e as consequências das doenças transmissíveis ou infecto contagiosas;",
+      "IV - a elaboração e a coordenação de projetos culturais, folclóricos e de valorização dos jovens agricultores, agricultores da melhor idade, das mulheres agricultoras e etnias;",
+      "V - a elaboração e a implementação de programas que visem a resgatar a cultura do uso das plantas medicinais, quanto aos aspectos de indicação e forma de uso."
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "A Agência",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/a-agencia/"
+      },
+      {
+        "nome_unidade": "Assessoria",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/assessoria/"
+      },
+      {
+        "nome_unidade": "Gerência de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/gerencia-de-administracao/"
+      },
+      {
+        "nome_unidade": "Gerência de Contratos e Convênios",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/gerencia-de-contratos-e-convenios/"
+      },
+      {
+        "nome_unidade": "Gerência de Desenvolvimento Agrário e Abastecimento",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/gerencia-de-desenvolvimento-agrario-e-abastecimento/"
+      },
+      {
+        "nome_unidade": "Gerência de Pesquisa Agropecuária",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/gerencia-de-pesquisa-agropecuaria/"
+      },
+      {
+        "nome_unidade": "Gerência de Regularização Fundiária e Cartografia",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/gerencia-de-regularizacao-fundiaria-e-cartografia/"
+      },
+      {
+        "nome_unidade": "Gerência de Tecnologia da Informação",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/gerencia-de-tecnologia-da-informacao/"
+      },
+      {
+        "nome_unidade": "Unidade Seccional de Controle Interno",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/unidade-seccional-de-controle-interno/"
+      },
+      {
+        "nome_unidade": "Unidade Técnica Estadual do Programa Nacional de Crédito Fundiário",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/unidade-tecnica-estadual-do-programa-nacional-de-credito-fundiario/"
+      },
+      {
+        "nome_unidade": "Centro de Comercialização da Agricultura Familiar",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/centro-de-comercializacao-da-agricultura-familiar/"
+      },
+      {
+        "nome_unidade": "Centro de Pesquisa e Capacitação da AGRAER",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/unidade-administrativa/centro-de-pesquisa-e-capacitacao-da-agraer/"
+      },
+      {
+        "nome_unidade": "Comitê de Aplicação do Modelo de Excelência em Gestão das Transferências da União",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/orgaos_colegiados/comite-de-aplicacao-do-modelo-de-excelencia-em-gestao-das-transferencias-da-uniao/"
+      },
+      {
+        "nome_unidade": "Comissão de Ética e Integridade",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/orgaos_colegiados/comissao-de-etica/"
+      },
+      {
+        "nome_unidade": "Comitê Setorial de Compliance",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/orgaos_colegiados/comite-setorial-de-compliance/"
+      },
+      {
+        "nome_unidade": "Comitê Técnico-Científico",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/orgaos_colegiados/comite-tecnico-cientifico/"
+      },
+      {
+        "nome_unidade": "Conselho de Administração",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/orgaos_colegiados/conselho-de-administracao/"
+      },
+      {
+        "nome_unidade": "Serviços",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/agraeragencia-de-desenvolvimento-agrario-e-extensao-rural-de-mato-grosso-do-sul71/servicos"
+      },
+      {
+        "nome_unidade": "Planejamento estratégico",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.agraer.ms.gov.br/a-agencia/planejamento-estrategico/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 38,
     "sigla": "IAGRO",
     "nome": "Agência Estadual de Defesa Sanitária Animal Vegetal  Mato Grosso do Sul",
     "url_site": "https://www.iagro.ms.gov.br",
-    "url_institucional": "https://www.iagro.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.iagro.ms.gov.br/a-agencia/",
+    "secretario": "Daniel de Barbosa Ingold",
+    "missao": "Promover a Defesa e a Inspeção Sanitária Animal e Vegetal e o desenvolvimento sustentável do agronegócio em Mato Grosso do Sul.",
+    "competencias": [
+      "À Agência Estadual de Defesa Sanitária, Animal e Vegetal (IAGRO), autarquia vinculada à Secretaria de Estado de Meio Ambiente, Desenvolvimento, Ciência e Tecnologia, compete:",
+      "I - a inspeção, o controle e a fiscalização de serviços de produção, bem como a comercialização, a utilização, o trânsito e o ingresso de animais, de vegetais, de produtos e de subprodutos de origem animal, vegetal e de insumos agropecuários no território do Estado, para promoção de ações de defesa sanitária animal e vegetal;",
+      "II - a fiscalização e a aplicação de medidas de natureza sanitária ou de ordem legal no combate à disseminação de pragas e de doenças dos vegetais e de animais, que impliquem risco para culturas e criações, visando à proteção do cidadão consumidor, bem como do benefício de agentes econômicos nacionais e internacionais;",
+      "III - a fiscalização da destinação final de resíduos e de embalagens vazias de agrotóxicos, seus componentes e afins;",
+      "IV - a fiscalização sanitária de projetos de construção ou de ampliação de estabelecimentos que armazenam, transformam, manipulam ou industrializam produtos e subprodutos de origem animal ou vegetal, bem como a prestação de orientação quanto aos aspectos sanitários e técnicos a esses estabelecimentos;",
+      "V - a interdição, por descumprimento de medidas sanitárias, profiláticas ou preventivas, de estabelecimento público ou particular, bem como a proibição do trânsito de animais e de vegetais, de seus produtos e de seus subprodutos e, ainda, a aplicação de multas e de outras sanções a infratores de normas legais e administrativas de defesa e de inspeção sanitária animal e vegetal;",
+      "VI - o sequestro de animais e de vegetais, a interdição de estabelecimentos agropecuários e a determinação de quarentena animal, a destruição de culturas ou de restos culturais, quando houver suspeita ou diagnóstico conclusivo, com iminente perigo à saúde de pessoas, de animais e de vegetais;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "A Agência",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/a-agencia/"
+      },
+      {
+        "nome_unidade": "Diretoria Executiva",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/unidade-administrativa/diretoria-executiva/"
+      },
+      {
+        "nome_unidade": "Gerência de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/unidade-administrativa/gerencia-de-administracao/"
+      },
+      {
+        "nome_unidade": "Gerência de Controle e Operações",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/unidade-administrativa/gerencia-de-controle-e-operacoes/"
+      },
+      {
+        "nome_unidade": "Gerência de Inspeção e Defesa Sanitária Animal",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/unidade-administrativa/gerencia-de-inspecao-e-defesa-sanitaria-animal/"
+      },
+      {
+        "nome_unidade": "Gerência de Inspeção e Defesa Sanitária Vegetal",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/unidade-administrativa/gerencia-de-inspecao-e-defesa-sanitaria-vegetal/"
+      },
+      {
+        "nome_unidade": "Gerência de Laboratórios",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/unidade-administrativa/gerencia-de-laboratorios/"
+      },
+      {
+        "nome_unidade": "Câmara Setorial Consultiva da Apicultura",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/camara-setorial-consultiva-da-apicultura/"
+      },
+      {
+        "nome_unidade": "Câmara Setorial Consultiva da Avicultura e Estrutiocultura",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/camara-setorial-consultiva-da-avicultura-e-estrutiocultura/"
+      },
+      {
+        "nome_unidade": "Câmara Setorial Consultiva da Bovinocultura de Leite",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/camara-setorial-consultiva-da-bovinocultura-de-leite/"
+      },
+      {
+        "nome_unidade": "Câmara Setorial Consultiva da Ovinocaprinocultura",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/camara-setorial-consultiva-da-ovinocaprinocultura/"
+      },
+      {
+        "nome_unidade": "Câmara Setorial Consultiva da Piscicultura",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/camara-setorial-consultiva-da-piscicultura/"
+      },
+      {
+        "nome_unidade": "Câmara Setorial Consultiva do Programa de Desenvolvimento Florestal",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/camara-setorial-consultiva-do-programa-de-desenvolvimento-florestal/"
+      },
+      {
+        "nome_unidade": "Câmara Setorial Consultiva da Suinocultura",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/camara-setorial-consultiva-da-suinocultura/"
+      },
+      {
+        "nome_unidade": "Câmara Setorial da Cadeia Produtiva do Leite",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/camara-setorial-da-cadeia-produtiva-do-leite/"
+      },
+      {
+        "nome_unidade": "Comissão Código de Ética e Conduta",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/orgaos_colegiados/comissao-codigo-de-etica-e-conduta/"
+      },
+      {
+        "nome_unidade": "Comitê Estadual de Controle da Ferrugem Asiática da Soja",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/comite-estadual-de-controle-da-ferrugem-asiatica-da-soja/"
+      },
+      {
+        "nome_unidade": "Comitê Gestor do Plano Estratégico Estadual do Programa Nacional de Erradicação e Prevenção da Febre Aftosa",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/comite-gestor-do-plano-estrategico-estadual-do-programa-nacional-de-erradicacao-e-prevencao-da-febre-aftosa/"
+      },
+      {
+        "nome_unidade": "Comitê Setorial de Compliance",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/orgaos_colegiados/comite-setorial-de-compliance/"
+      },
+      {
+        "nome_unidade": "Conselho de Administração",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/orgaos_colegiados/conselho-de-administracao/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Agrotóxicos",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/conselho-estadual-de-agrotoxicos/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Desenvolvimento Rural Sustentável",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/conselho-estadual-de-desenvolvimento-rural-sustentavel/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Política Agrícola e Agrária",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/conselho-estadual-de-politica-agricola-e-agraria/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Saúde Animal",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/conselho-estadual-de-saude-animal/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Recursos Administrativos",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/conselho-estadual-de-recursos-administrativos/"
+      },
+      {
+        "nome_unidade": "Grupo Especial de Atenção à Suspeita de Enfermidades ou Exóticas – GEASE",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.iagro.ms.gov.br/orgaos_colegiados/grupo-especial-de-atencao-a-suspeita-de-enfermidades-ou-exoticas/"
+      },
+      {
+        "nome_unidade": "Serviços",
+        "tipo": "agencia",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.ms.gov.br/orgao/iagroagencia-estadual-de-defesa-sanitaria-animal-de-vegetal-de-mato-grosso-do-sul74/servicos"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 39,
@@ -1483,14 +3029,156 @@
     "sigla": "IMASUL",
     "nome": "Instituto de Meio Ambiente de Mato Grosso do Sul",
     "url_site": "https://www.imasul.ms.gov.br",
-    "url_institucional": "https://www.imasul.ms.gov.br/a-secretaria/",
-    "secretario": null,
-    "missao": null,
-    "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "url_institucional": "https://www.imasul.ms.gov.br/o-instituto/",
+    "secretario": "André Borges Barros de Araújo",
+    "missao": "Promover a gestão ambiental propondo e executando políticas e ações que visem ao desenvolvimento sustentável em Mato Grosso do Sul.",
+    "competencias": [
+      "I - planejar, coordenar, supervisionar e controlar as ações relativas ao meio ambiente, visando à compatibilização do desenvolvimento econômico e social com a preservação da qualidade ambiental e do equilíbrio ecológico;",
+      "II - incentivar, promover e executar pesquisas, estudos, levantamentos técnicos e monitoramento visando à manutenção da qualidade e à quantidade dos recursos ambientais;",
+      "III - conceder o licenciamento ambiental e realizar o controle de obras, empreendimentos e atividades efetivas ou potencialmente poluidoras e ou modificadoras do meio ambiente;",
+      "IV - promover e apoiar as ações relacionadas com a conservação e a recuperação das áreas ameaçadas de degradação e das já degradadas por atividades econômicas de qualquer natureza;",
+      "V - promover, coordenar e realizar a fiscalização das atividades poluidoras, de exploração dos recursos naturais e dos produtos e subprodutos decorrentes dessa exploração;",
+      "VI - aplicar as penalidades definidas em lei aos infratores da legislação ambiental, nos casos que excedam a competência das autoridades federais e municipais;",
+      "VII - propor a criação, extinção, modificação de limites e finalidades das Unidades de Conservação da Natureza (UCs) e dos espaços territoriais especialmente protegidos pelo Poder Público e promover sua implantação e administração;"
+    ],
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Diretoria de Desenvolvimento e Biodiversidade",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/unidade-administrativa/diretoria-de-desenvolvimento-e-biodiversidade/"
+      },
+      {
+        "nome_unidade": "Diretoria de Licenciamento e Fiscalização",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/unidade-administrativa/diretoria-de-licenciamento-e-fiscalizacao/"
+      },
+      {
+        "nome_unidade": "Diretoria Florestal",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/unidade-administrativa/diretoria-florestal/"
+      },
+      {
+        "nome_unidade": "Gerência da Central de Atendimento",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/unidade-administrativa/gerencia-da-central-de-atendimento/"
+      },
+      {
+        "nome_unidade": "Gerência de Administração",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/unidade-administrativa/gerencia-de-administracao/"
+      },
+      {
+        "nome_unidade": "Gerência de Assuntos Ambientais",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/unidade-administrativa/gerencia-de-assuntos-ambientais/"
+      },
+      {
+        "nome_unidade": "Gerência de Assuntos Institucionais",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/unidade-administrativa/gerencia-de-assuntos-institucionais/"
+      },
+      {
+        "nome_unidade": "Gerência dos Escritórios Regionais e Locais",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/unidade-administrativa/gerencia-dos-escritorios-regionais-e-locais/"
+      },
+      {
+        "nome_unidade": "Câmara de Compensação Ambiental",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/camara-de-compensacao-ambiental/"
+      },
+      {
+        "nome_unidade": "Câmara Técnica Recursal",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/camara-tecnica-recursal/"
+      },
+      {
+        "nome_unidade": "Comissão Interinstitucional de Educação Ambiental",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/comissao-interinstitucional-de-educacao-ambiental/"
+      },
+      {
+        "nome_unidade": "Comitê Estadual da Reserva da Biosfera da Mata Atlântica de Mato Grosso do Sul – CERBMA-MS",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/comite-estadual-da-reserva-da-biosfera-da-mata-atlantica-de-mato-grosso-do-sul-cerbma-ms/"
+      },
+      {
+        "nome_unidade": "Comitê Estadual da Reserva da Biosfera do Pantanal de Mato Grosso do Sul – CERBPan-MS",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/comite-estadual-da-reserva-da-biosfera-do-pantanal-de-mato-grosso-do-sul-cerbpan-ms/"
+      },
+      {
+        "nome_unidade": "Comitê Gestor da Área Especial de Interesse Turístico Estrada Parque Pantanal",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/comite-gestor-da-area-especial-de-interesse-turistico-estrada-parque-pantanal/"
+      },
+      {
+        "nome_unidade": "Comitês de Bacias Hidrográficas",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/comites-de-bacias-hidrograficas/"
+      },
+      {
+        "nome_unidade": "Conselhos Consultivos de Unidades de Conservação",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/conselhos-consultivos-de-unidades-de-conservacao/"
+      },
+      {
+        "nome_unidade": "Conselho de Administração",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.imasul.ms.gov.br/orgaos_colegiados/conselho-de-administracao/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Controle Ambiental",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/conselho-estadual-de-controle-ambiental/"
+      },
+      {
+        "nome_unidade": "Conselho Estadual de Recursos Hídricos",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.semadesc.ms.gov.br/orgaos_colegiados/conselho-estadual-de-recursos-hidricos/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 41,
@@ -1739,42 +3427,191 @@
     "sigla": "HRMS",
     "nome": "HOSPITAL REGIONAL DE MATO GROSSO DO SUL",
     "url_site": "https://www.hrms.ms.gov.br",
-    "url_institucional": "https://www.hrms.ms.gov.br/a-secretaria/",
+    "url_institucional": "https://www.hospitalregional.ms.gov.br/missao/",
     "secretario": null,
     "missao": null,
     "competencias": [],
     "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 58,
     "sigla": "SECOM",
     "nome": "Secretaria-Executiva de Comunicação",
     "url_site": "https://corridadospoderes.ms.gov.br",
-    "url_institucional": "https://corridadospoderes.ms.gov.br/a-secretaria/",
-    "secretario": null,
+    "url_institucional": "https://www.segov.ms.gov.br/unidade-administrativa/secretaria-executiva-de-comunicacao/",
+    "secretario": "Funções",
     "missao": null,
     "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Secretaria-Executiva de Comunicação",
+        "tipo": "secretaria-executiva",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/unidade-administrativa/secretaria-executiva-de-comunicacao/"
+      },
+      {
+        "nome_unidade": "Secretaria-Executiva de Gestão Estratégica e Municipalismo",
+        "tipo": "secretaria-executiva",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/unidade-administrativa/secretaria-executiva-de-gestao-estrategica-e-municipalismo/"
+      },
+      {
+        "nome_unidade": "Secretaria-Executiva de Transformação Digital",
+        "tipo": "secretaria-executiva",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/unidade-administrativa/secretaria-executiva-de-transformacao-digital/"
+      },
+      {
+        "nome_unidade": "Consultoria Legislativa",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/unidade-administrativa/conleg/"
+      },
+      {
+        "nome_unidade": "Codesul",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/orgaos_colegiados/codesul/"
+      },
+      {
+        "nome_unidade": "Consórcio Brasil Central",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/orgaos_colegiados/consorcio-brasil-central/"
+      },
+      {
+        "nome_unidade": "Conselho Gestor de Parcerias",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/orgaos_colegiados/conselho-gestor-de-parcerias/"
+      },
+      {
+        "nome_unidade": "Conselho de Governança",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/orgaos_colegiados/conselho-de-governanca/"
+      },
+      {
+        "nome_unidade": "Rede de Parcerias",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.segov.ms.gov.br/orgaos_colegiados/rede-de-parcerias/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 59,
     "sigla": "ACADEPOL",
     "nome": "Academia da Polícia Civil do Estado de Mato Grosso do Sul",
     "url_site": "https://www.acadepol.ms.gov.br",
-    "url_institucional": "https://www.acadepol.ms.gov.br/a-secretaria/",
+    "url_institucional": "https://www.pc.ms.gov.br/unidade-administrativa/academia-de-policia-civil/",
     "secretario": null,
     "missao": null,
     "competencias": [],
-    "estrutura_interna": [],
-    "scraping_ok": false,
-    "http_status": null,
-    "erro": "HTTP 404"
+    "estrutura_interna": [
+      {
+        "nome_unidade": "Academia de Polícia Civil",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/academia-de-policia-civil/"
+      },
+      {
+        "nome_unidade": "Corregedoria-Geral da Polícia Civil",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/corregedoria-geral-da-policia-civil/"
+      },
+      {
+        "nome_unidade": "Ouvidoria da Polícia Civil",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/ouvidoria-da-policia-civil/"
+      },
+      {
+        "nome_unidade": "Departamento de Inteligência Policial",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-inteligencia-policial/"
+      },
+      {
+        "nome_unidade": "Departamento de Gestão de Pessoal",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-gestao-de-pessoal/"
+      },
+      {
+        "nome_unidade": "Departamento de Polícia Especializada",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-policia-especializada/"
+      },
+      {
+        "nome_unidade": "Departamento de Polícia da Capital",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-policia-da-capital/"
+      },
+      {
+        "nome_unidade": "Departamento de Polícia do Interior",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-policia-do-interior/"
+      },
+      {
+        "nome_unidade": "Departamento de Recursos e Apoio Policial",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-recursos-e-apoio-policial/"
+      },
+      {
+        "nome_unidade": "Departamento de Repressão à Corrupção e ao Crime Organizado",
+        "tipo": "orgao",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/unidade-administrativa/departamento-de-repressao-a-corrupcao-e-ao-crime-organizado/"
+      },
+      {
+        "nome_unidade": "Conselho de Ensino da Academia da Polícia Civil",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/orgaos_colegiados/conselho-de-ensino-da-academia-da-policia-civil/"
+      },
+      {
+        "nome_unidade": "Conselho Superior da Polícia",
+        "tipo": "colegiado",
+        "nivel_hierarquico": 1,
+        "sigla_unidade": null,
+        "url": "https://www.pc.ms.gov.br/orgaos_colegiados/conselho-superior-da-policia/"
+      }
+    ],
+    "scraping_ok": true,
+    "http_status": 200,
+    "erro": null
   },
   {
     "id": 60,
