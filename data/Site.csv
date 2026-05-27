@@ -1,0 +1,97 @@
+"id","nome","url","usuarioId","orgaoId","ativo","matomoIdSite","designSystem"
+1,Departamento Estadual de Trânsito de Mato Grosso do Sul,https://www.detran.ms.gov.br,,26,1,184,1
+2,E-Fazenda,https://eservicos.sefaz.ms.gov.br,,31,0,307,0
+3,Portal Único,https://www.ms.gov.br,,43,1,298,0
+4,Secretaria de Estado de Fazenda,https://www.sefaz.ms.gov.br,,31,1,94,1
+5,Agência de Noticias do Governo de Mato Grosso do Sul,https://agenciadenoticias.ms.gov.br,,58,1,295,0
+6,Secretaria de Estado de Educação de Mato Grosso do Sul,https://www.sed.ms.gov.br,,42,1,51,1
+7,Nota Premiada,https://www.notamspremiada.ms.gov.br,,31,1,265,0
+8,Secretaria de Estado de Justiça e Segurança Pública,https://www.sejusp.ms.gov.br,,11,1,15,1
+9,Secretaria de Estado de Saúde,https://www.saude.ms.gov.br,,22,1,93,1
+10,Secretaria de Estado de Assistência Social e dos Direitos Humanos,https://www.sead.ms.gov.br,,23,1,19,1
+11,Junta Comercial de Mato Grosso do Sul,https://www.jucems.ms.gov.br,,25,1,88,0
+12,Agência Estadual de Administração do Sistema Penitenciário,https://www.agepen.ms.gov.br,,17,1,47,1
+13,"Secretaria de Meio Ambiente, Desenvolvimento, Ciência, Tecnologia e Inovação",https://www.semadesc.ms.gov.br,,7,1,37,1
+14,Instituto de Meio Ambiente de Mato Grosso do Sul,https://www.imasul.ms.gov.br,,40,1,57,1
+15,Corpo de Bombeiros Militar de MS,https://www.bombeiros.ms.gov.br,,4,1,32,0
+16,Imprensa Oficial - Diário Oficial de Mato Grosso do Sul,https://www.imprensaoficial.ms.gov.br,,28,1,11,1
+17,Coordenadoria-Geral de Perícias,https://www.cgp.sejusp.ms.gov.br,,11,1,205,1
+18,Secretaria de Estado de Administração,https://www.sad.ms.gov.br,,28,1,4,1
+19,Bioparque Pantanal,https://bioparquepantanal.ms.gov.br,,39,1,283,0
+20,Fundação do Trabalho,https://www.funtrab.ms.gov.br,,20,1,14,1
+21,Hospital Regional,https://www.hrms.ms.gov.br,,44,1,86,0
+22,Polícia Civil MS,https://www.pc.ms.gov.br,,13,1,90,1
+23,Secretaria-Executiva de Transformação Digital,https://www.setdig.ms.gov.br/,,43,1,1,0
+24,Autoatendimento - SETDIG,https://www.autoatendimento.ms.gov.br,,43,1,157,0
+25,Portal Estadual de Concursos e Processos Seletivos,https://www.sad.ms.gov.br/informativo/concursos-publicos-e-processos-seletivos,,28,0,84,1
+26,Agência de Desenvolvimento Agrário e Extensão Rural,https://www.agraer.ms.gov.br,,34,1,52,1
+27,Portal da Transparência,https://www.transparencia.ms.gov.br,,21,1,104,0
+28,Procuradoria-Geral do Estado de Mato Grosso do Sul,https://www.pge.ms.gov.br,,8,1,39,1
+29,Agencia de Previdência Social de MS,https://www.ageprev.ms.gov.br,,29,1,29,0
+30,Compras MS,https://www.compras.ms.gov.br,,60,1,261,0
+31,Agência de Habitação Popular do Estado de Mato Grosso do Sul,https://www.agehab.ms.gov.br,,10,1,34,1
+32,Fundação de Desporto e Lazer de Mato Grosso do Sul,https://www.fundesporte.ms.gov.br,,18,1,27,0
+33,Carta de Serviços SEFAZ,https://www.catalogo.sefaz.ms.gov.br,,31,1,69,0
+34,Polícia Militar de Mato Grosso do Sul,https://www.pm.ms.gov.br,,33,1,31,0
+35,Gestão por Competência,https://www.sad.ms.gov.br/programas-e-projetos/gestao-por-competencia,,28,0,174,1
+36,Fundação de Cultura de Mato Grosso do Sul,https://www.fundacaodecultura.ms.gov.br,,15,1,17,1
+37,Secretaria-Executiva de Orientação e Defesa do Consumidor,https://www.procon.ms.gov.br,,23,1,43,1
+38,Escolagov - Fundação Escola de Governo de Mato Grosso do Sul,https://www.escolagov.ms.gov.br,,28,1,64,0
+39,Agendamento Bioparque Pantanal,https://agendamento.bioparquepantanal.ms.gov.br,,39,1,286,0
+40,PORTAL do RH - o Portal do Gestor de Recursos Humanos de MS,https://www.sad.ms.gov.br/informativo/calendarios,,61,0,67,1
+41,Departamento de Operações de Fronteira,https://www.dof.ms.gov.br,,11,1,75,0
+42,Nota Fiscal Eletrônica,https://www.nfe.ms.gov.br,,31,1,71,0
+43,"Fundação de Apoio Ao Desenvolvimento do Ensino, Ciência e Tecnologia do Estado de Mato Grosso do Sul.",https://www.fundect.ms.gov.br,,9,1,230,0
+44,Agência Estadual de Gestão de Empreendimentos,https://www.agesul.ms.gov.br,,12,1,13,0
+45,Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul,https://www.agems.ms.gov.br,,27,1,53,1
+46,Hemosul,https://www.hemosul.ms.gov.br,,22,1,28,0
+47,Controladoria-Geral do Estado,https://www.cge.ms.gov.br,,21,1,202,1
+48,"Secretaria de Estado de Turismo, Esporte e Cultura",https://www.setesc.ms.gov.br,,14,1,276,1
+49,Governo do Estado de Mato Grosso do Sul,https://servicos.efazenda.ms.gov.br/calculafrete,,31,0,188,0
+50,Fundação de Turismo de Mato Grosso do Sul,https://www.turismo.ms.gov.br,,14,1,45,0
+51,Agência Estadual de Metrologia,https://www.aem.ms.gov.br,,5,1,60,1
+52,Nota Fiscal do Consumidor Eletrônica,https://www.nfce.ms.gov.br,,31,1,126,0
+53,Novo Ensino Medio - Mato Grosso do Sul,https://www.sed.ms.gov.br/programas-e-projetos/novo-ensino-medio,,42,0,282,1
+54,Centro de Monitoramento do Tempo e do Clima de MS,https://www.cemtec.ms.gov.br,,7,1,55,0
+55,Assinador Digital,https://www.assinadordigital.ms.gov.br,,31,1,161,0
+56,Coordenadoria de Fiscalização de Mercadorias em Trânsito,https://www.cofimt.ms.gov.br,,31,1,58,0
+57,Secretaria de Estado de Infraestrutura e Logística,https://www.seilog.ms.gov.br,,41,1,5,1
+58,Escritório de Parcerias Estratégicas,https://www.epe.segov.ms.gov.br,,39,0,247,1
+59,Educação Profissional,https://www.educacaoprofissional.sed.ms.gov.br,,42,0,254,0
+60,Academia da Polícia Civil do Estado de Mato Grosso do Sul,https://www.acadepol.ms.gov.br,,59,1,30,1
+61,Censo - Previdencíario,https://www.censo.ms.gov.br,,29,1,290,0
+62,Portal do ICMS - Substituição Tributária,https://www.substituicaotributaria.ms.gov.br,,31,0,23,0
+63,"3ª Corrida dos Poderes",https://corridadospoderes.ms.gov.br,,58,1,301,1
+64,Lei Geral de Proteção de Dados Pessoais,https://www.lgpd.ms.gov.br,,39,1,274,0
+65,Secretaria de Estado de Governo e Gestão Estratégica,https://www.segov.ms.gov.br,,39,1,3,1
+66,Guia Digital do Governo de MS,https://www.designsystem.ms.gov.br,,43,0,284,1
+67,Manifesto Eletrônico de Documentos Fiscais,https://www.mdfe.ms.gov.br,,31,1,24,0
+68,Coronavírus MS,https://www.coronavirus.ms.gov.br,,22,1,256,0
+69,Escola de Saúde Pública Dr. Jorge David Nasser,https://www.esp.ms.gov.br,,22,1,50,0
+70,Escrituração Fiscal Digital,https://www.sefaz.ms.gov.br/programas-e-projetos/efd,,31,0,20,1
+71,MS Cultural,https://mscultural.ms.gov.br,,14,1,309,0
+72,Canal de Denúncia - MS,https://www.canaldedenuncia.ms.gov.br,,28,1,306,0
+73,Tribunal Administrativo Tributário,https://www.sefaz.ms.gov.br/unidade-administrativa/tribunal-administrativo-tributario,,31,0,7,1
+74,CRE 5 Dourados,https://www.sed.ms.gov.br/cre5,,42,0,134,1
+75,Programa Estadual de Educação Fiscal,https://www.educacaofiscal.ms.gov.br,,31,1,70,0
+76,Segurança Patrimonial,https://www.segurancapatrimonial.ms.gov.br,,28,0,40,0
+77,Centrais de Abastecimento de Mato Grosso do Sul,https://www.ceasa.ms.gov.br,,34,1,83,0
+78,Conhecimento de Transporte Eletrônico,https://www.cte.ms.gov.br,,31,1,21,0
+79,Secretaria de Estado da Cidadania,https://www.sec.ms.gov.br,,24,1,304,1
+80,Conselho Estadual de Educação,https://www.cee.ms.gov.br,,42,1,63,0
+81,Parque das Nações Indígenas,https://www.parquedasnacoesindigenas.ms.gov.br,,7,1,231,0
+82,Escola Técnica do SUS - Prof. Ena de Araújo Galvão,https://www.etsus.ms.gov.br,,22,1,49,0
+83,CRE 04 Coxim,https://www.sed.ms.gov.br/cre4,,42,0,131,1
+84,Centro Integrado de Operações de Segurança,https://www.sejusp.ms.gov.br/unidade-administrativa/centro-integrado-de-operacoes-de-seguranca,,11,0,235,1
+85,Conselho Estadual de Trânsito,https://www.sejusp.ms.gov.br/orgaos_colegiados/conselho-estadual-de-transito-cetran,,11,0,61,1
+86,Nota Fiscal de Energia Elétrica Eletrônica,https://www.sefaz.ms.gov.br/documentos-fiscais-eletronicos/nf3-e,,31,0,262,1
+87,CRE 11 Ponta Porã,https://www.sed.ms.gov.br/cre11,,42,0,139,1
+88,Portal de Dados Abertos,https://www.dados.ms.gov.br,,43,1,288,0
+89,Fundação de Apoio e Desenvolvimento Educação Básica de Mato Grosso do Sul,https://www.fadeb.ms.gov.br,,3,1,278,1
+90,Centro de Educação Profissional Ezequiel Ferreira Lima,https://www.sed.ms.gov.br/cepef-abre-inscricoes-para-curso-destinado-aos-profissionais-da-educacao-nao-docentes,,42,0,68,1
+91,Secretaria de Estado da Casa Civil,https://www.casacivil.ms.gov.br,,16,1,294,1
+92,Agência Estadual de Defesa Sanitária Animal e Vegetal,https://www.iagro.ms.gov.br,,38,1,44,1
+94,Não se cale,https://www.naosecale.ms.gov.br,,14,1,255,1
+102,MS Ativo,https://msativo.ms.gov.br,,39,1,310,1
+114,MS Mineral,https://www.msmineral.ms.gov.br,,7,1,308,0
+116,Defesa Civil,https://www.defesacivil.ms.gov.br,,39,1,,1

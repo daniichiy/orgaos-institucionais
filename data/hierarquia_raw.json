@@ -1,0 +1,373 @@
+{
+  "fonte": "Decreto Nº 16.165, de 25 de abril de 2023",
+  "lei": "Lei nº 6.035/2022 e Lei nº 6.042/2023",
+  "hierarquia": {
+    "nome": "GOVERNADORIA DO ESTADO",
+    "sigla": null,
+    "vinculados": [
+      {
+        "nome": "Gabinete do Governador",
+        "sigla": null,
+        "vinculados": []
+      },
+      {
+        "nome": "Gabinete do Vice-Governador",
+        "sigla": null,
+        "vinculados": []
+      },
+      {
+        "nome": "Conselho de Estado",
+        "sigla": null,
+        "vinculados": []
+      },
+      {
+        "nome": "Secretaria de Estado de Governo e Gestão Estratégica",
+        "sigla": "SEGOV",
+        "vinculados": [
+          {
+            "nome": "Conselho de Governança",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Assessoria Especial dos Conselhos e Consórcios",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Escritório Estadual de Parcerias Estratégicas",
+            "sigla": "EPE",
+            "vinculados": []
+          },
+          {
+            "nome": "Escritório Estadual de Relações Internacionais",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Consultoria Legislativa",
+            "sigla": "CONLEG",
+            "vinculados": []
+          },
+          {
+            "nome": "Coordenadoria Estadual de Proteção e Defesa Civil",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Comunicação",
+            "sigla": "SECOM",
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Transformação Digital",
+            "sigla": "SETDIG",
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Gestão Estratégica e Municipalismo",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Gestão Política - Interior",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Gestão Política - Capital",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Escritório de Relações Institucionais e Políticas no Distrito Federal",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Casa Militar",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Cerimonial",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Agência Estadual de Regulação de Serviços Públicos",
+            "sigla": "AGEMS",
+            "vinculados": []
+          },
+          {
+            "nome": "Fundação Estadual Jornalista Luiz Chagas de Rádio e TV Educativa",
+            "sigla": "FERTEL",
+            "vinculados": []
+          },
+          {
+            "nome": "Conselho Gestor do Programa Estadual de Parcerias",
+            "sigla": "PROP-MS",
+            "vinculados": []
+          },
+          {
+            "nome": "Conselho de Desenvolvimento e Integração Sul",
+            "sigla": "CODESUL",
+            "vinculados": []
+          },
+          {
+            "nome": "Fundação Escola de Governo de Mato Grosso do Sul",
+            "sigla": "ESCOLAGOV",
+            "vinculados": []
+          },
+          {
+            "nome": "Agência de Previdência Social de Mato Grosso do Sul",
+            "sigla": "AGEPREV",
+            "vinculados": []
+          }
+        ]
+      },
+      {
+        "nome": "Secretaria de Estado da Casa Civil",
+        "sigla": "CASACIVIL",
+        "vinculados": []
+      },
+      {
+        "nome": "Controladoria-Geral do Estado",
+        "sigla": "CGE",
+        "vinculados": []
+      },
+      {
+        "nome": "Secretaria de Estado de Fazenda",
+        "sigla": "SEFAZ",
+        "vinculados": []
+      },
+      {
+        "nome": "Secretaria de Estado de Administração",
+        "sigla": "SAD",
+        "vinculados": []
+      },
+      {
+        "nome": "Procuradoria-Geral do Estado",
+        "sigla": "PGE",
+        "vinculados": []
+      },
+      {
+        "nome": "Secretaria de Estado de Educação",
+        "sigla": "SED",
+        "vinculados": [
+          {
+            "nome": "Fundação de Apoio e Desenvolvimento à Educação Básica",
+            "sigla": "FADEB",
+            "vinculados": []
+          },
+          {
+            "nome": "Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia",
+            "sigla": "FUNDECT",
+            "vinculados": []
+          },
+          {
+            "nome": "Universidade Estadual de Mato Grosso do Sul",
+            "sigla": "UEMS",
+            "vinculados": []
+          }
+        ]
+      },
+      {
+        "nome": "Secretaria de Estado de Saúde",
+        "sigla": "SES",
+        "vinculados": [
+          {
+            "nome": "Fundação Serviços de Saúde de Mato Grosso do Sul",
+            "sigla": "FUNSAU",
+            "vinculados": []
+          },
+          {
+            "nome": "Hospital Regional de Mato Grosso do Sul",
+            "sigla": "HRMS",
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Saúde",
+            "sigla": null,
+            "vinculados": []
+          }
+        ]
+      },
+      {
+        "nome": "Secretaria de Estado de Justiça e Segurança Pública",
+        "sigla": "SEJUSP",
+        "vinculados": [
+          {
+            "nome": "Polícia Militar de Mato Grosso do Sul",
+            "sigla": "PMMS",
+            "vinculados": []
+          },
+          {
+            "nome": "Polícia Civil de Mato Grosso do Sul",
+            "sigla": "PCMS",
+            "vinculados": []
+          },
+          {
+            "nome": "Agência Estadual de Administração do Sistema Penitenciário",
+            "sigla": "AGEPEN",
+            "vinculados": []
+          },
+          {
+            "nome": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
+            "sigla": "DETRAN",
+            "vinculados": []
+          },
+          {
+            "nome": "Corpo de Bombeiros Militar de Mato Grosso do Sul",
+            "sigla": "CBMMS",
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Segurança Pública",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Coordenadoria-Geral de Perícias",
+            "sigla": "CGP",
+            "vinculados": []
+          }
+        ]
+      },
+      {
+        "nome": "Secretaria de Estado de Assistência Social e dos Direitos Humanos",
+        "sigla": "SEAD",
+        "vinculados": [
+          {
+            "nome": "Secretaria-Executiva de Assistência Social",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Direitos Humanos",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Orientação e Defesa do Consumidor",
+            "sigla": "PROCON",
+            "vinculados": []
+          },
+          {
+            "nome": "Fundação do Trabalho de Mato Grosso do Sul",
+            "sigla": "FUNTRAB",
+            "vinculados": []
+          }
+        ]
+      },
+      {
+        "nome": "Secretaria de Estado de Turismo, Esporte, Cultura e Cidadania",
+        "sigla": "SETESCC",
+        "vinculados": [
+          {
+            "nome": "Fundação de Cultura de Mato Grosso do Sul",
+            "sigla": "FCMS",
+            "vinculados": []
+          },
+          {
+            "nome": "Fundação de Desporto e Lazer de Mato Grosso do Sul",
+            "sigla": "FUNDESPORTE",
+            "vinculados": []
+          },
+          {
+            "nome": "Fundação de Turismo de Mato Grosso do Sul",
+            "sigla": "FUNDTUR",
+            "vinculados": []
+          },
+          {
+            "nome": "Junta Comercial do Estado de Mato Grosso do Sul",
+            "sigla": "JUCEMS",
+            "vinculados": []
+          },
+          {
+            "nome": "Agência Estadual de Metrologia",
+            "sigla": "AEM",
+            "vinculados": []
+          }
+        ]
+      },
+      {
+        "nome": "Secretaria de Estado de Meio Ambiente, Desenvolvimento, Ciência, Tecnologia e Inovação",
+        "sigla": "SEMADESC",
+        "vinculados": [
+          {
+            "nome": "Secretaria-Executiva de Meio Ambiente",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Agricultura Familiar, Povos Originários e Comunidades Tradicionais",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Secretaria-Executiva de Qualificação Profissional e Trabalho",
+            "sigla": null,
+            "vinculados": []
+          },
+          {
+            "nome": "Instituto de Meio Ambiente de Mato Grosso do Sul",
+            "sigla": "IMASUL",
+            "vinculados": []
+          },
+          {
+            "nome": "Agência de Desenvolvimento Agrário e Extensão Rural",
+            "sigla": "AGRAER",
+            "vinculados": []
+          },
+          {
+            "nome": "Agência Estadual de Defesa Sanitária Animal e Vegetal",
+            "sigla": "IAGRO",
+            "vinculados": []
+          },
+          {
+            "nome": "Fundação de Cultura de Mato Grosso do Sul",
+            "sigla": "FCMS",
+            "vinculados": []
+          },
+          {
+            "nome": "Companhia de Gás do Estado de Mato Grosso do Sul",
+            "sigla": "MSGÁS",
+            "vinculados": []
+          },
+          {
+            "nome": "Empresa de Gestão de Recursos Minerais",
+            "sigla": "MS-MINERAL",
+            "vinculados": []
+          },
+          {
+            "nome": "Consórcio Interestadual sobre o Clima - Brasil Verde",
+            "sigla": "BRV",
+            "vinculados": []
+          }
+        ]
+      },
+      {
+        "nome": "Secretaria de Estado de Infraestrutura e Logística",
+        "sigla": "SEILOG",
+        "vinculados": [
+          {
+            "nome": "Agência Estadual de Gestão de Empreendimentos",
+            "sigla": "AGESUL",
+            "vinculados": []
+          },
+          {
+            "nome": "Agência de Habitação Popular de Mato Grosso do Sul",
+            "sigla": "AGEHAB",
+            "vinculados": []
+          },
+          {
+            "nome": "Empresa de Saneamento de Mato Grosso do Sul",
+            "sigla": "SANESUL",
+            "vinculados": []
+          }
+        ]
+      }
+    ]
+  }
+}
