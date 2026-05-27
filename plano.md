@@ -55,14 +55,15 @@ Site.csv        ─┘                                         │
 ### Fases e dependências
 
 ```
-[A] pdf_parser.py       → hierarquia_raw.json               (independente)
-[B] csv_loader.py       → mapa_orgaos.json                  (independente)
-[C] sqlite_loader.py    → schema + seed                     (depende A+B)
-[D] fase_d_inspecao.py  → page_structure.md + validação     (depende B)
-[E] fase_e_scraping.py  → scraping_results.json             (depende B+D)
-[F] sqlite_loader.py    → upsert dados + estrutura_interna  (depende C+E)
-[G] mermaid_builder.py  → organograma.md                    (depende A)
-[H] obsidian_writer.py  → notas no vault                    (depende F)
+[A] pdf_parser.py             → hierarquia_raw.json               (independente)
+[B] csv_loader.py             → mapa_orgaos.json                  (independente)
+[C] sqlite_loader.py          → schema + seed                     (depende A+B)
+[D] inspect_pages.py          → page_structure.md + validação     (depende B)
+[E] scrape_orgs.py            → scraping_results.json             (depende B+D)
+[E2] scrape_alternate_routes.py → scraping_results.json (complemento) (depende E)
+[F] load_scraped_data.py      → upsert dados + estrutura_interna  (depende C+E)
+[G] mermaid_builder.py        → organograma.md                    (depende A)
+[H] export_vault_notes.py     → notas no vault                    (depende F)
 ```
 
 ---
@@ -102,8 +103,11 @@ orgaos-institucionais/
 │   └── organograma.md           # pendente (Fase G) — Mermaid
 │
 ├── scripts/
-│   ├── fase_d_inspecao.py       # executa inspeção + documenta seletores
-│   └── fase_e_scraping.py       # executa scraping em lote
+│   ├── inspect_pages.py         # executa inspeção + documenta seletores
+│   ├── scrape_orgs.py           # executa scraping em lote (rota /a-secretaria/)
+│   ├── scrape_alternate_routes.py # scraping de URLs alternativas (autarquias, fundações)
+│   ├── load_scraped_data.py     # upsert scraping_results.json → SQLite
+│   └── export_vault_notes.py   # exporta notas Obsidian localmente
 │
 ├── src/
 │   ├── extract/

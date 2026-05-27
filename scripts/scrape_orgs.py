@@ -1,9 +1,9 @@
 """
-Fase E: scraping em lote de todas as secretarias com url_institucional.
+Scraping em lote de todas as secretarias com url_institucional.
 Lê data/mapa_orgaos.json → chama scrape_secretaria para cada →
 salva data/scraping_results.json + registra em scraping_log do SQLite.
 
-Execução: python scripts/fase_e_scraping.py
+Execução: python scripts/scrape_orgs.py
 """
 import json
 import sys

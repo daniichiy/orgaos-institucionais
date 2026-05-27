@@ -1,9 +1,9 @@
 """
-Fase F: upsert de dados de scraping no SQLite.
+Upsert de dados de scraping no SQLite.
 Lê scraping_results.json → atualiza secretario/missao/competencias
 e insere estrutura_interna para cada órgão com scraping_ok=True.
 
-Execução: python scripts/fase_f_carga_sqlite.py
+Execução: python scripts/load_scraped_data.py
 """
 import json
 import sqlite3

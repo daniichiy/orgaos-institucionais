@@ -1,8 +1,8 @@
 """
-Fase E2: scraping das URLs alternativas dos órgãos que retornaram 404 na Fase E.
-Autarquias, fundações, agências e corpos militares usam rotas diferentes de /a-secretaria/.
+Scraping das URLs alternativas dos órgãos que retornaram 404 na rota /a-secretaria/.
+Autarquias, fundações, agências e corpos militares usam rotas próprias.
 
-Execução: python scripts/fase_e2_scraping_alternativo.py
+Execução: python scripts/scrape_alternate_routes.py
 """
 import json
 import sys

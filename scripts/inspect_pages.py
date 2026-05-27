@@ -1,6 +1,6 @@
 """
-Fase D: inspeciona 3 URLs /a-secretaria/ e documenta seletores em docs/page_structure.md.
-Execução: python scripts/fase_d_inspecao.py
+Inspeciona 3 URLs /a-secretaria/ e documenta seletores em docs/page_structure.md.
+Execução: python scripts/inspect_pages.py
 """
 import sys
 from pathlib import Path
