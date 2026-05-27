@@ -35,6 +35,12 @@ Os dados alimentam:
 - 38 com site mapeado (url_institucional disponível)
 - 9 sem site no cadastro: ESCOLAGOV, FUNSAU, CGP, MSGAS, UEMS, FUNDTUR, FERTELEDUCATIVAMS, SANESUL, SUGESP
 
+**Resultado do scraping ampliado (Fase E + E2):**
+- 43/47 órgãos com scraping_ok=True
+- 70% com secretário | 62% com missão | 57% com competências
+- 397 unidades internas mapeadas
+- Falhas: FUNSAU (sem URL), FERTELEDUCATIVAMS (sem URL), AGESUL (HTTP 404), UEMS (SSL error)
+
 ---
 
 ## 3. Arquitetura do Pipeline
@@ -70,9 +76,10 @@ Site.csv        ─┘                                         │
 | **C** | Schema SQLite + seed | ✅ Concluída | `data/institucional.db` (47 registros) |
 | **D** | Inspeção de 3 URLs /a-secretaria/ | ✅ Concluída | `docs/page_structure.md` |
 | **E** | Scraping em lote (38 URLs) | ✅ Concluída | `data/scraping_results.json` (14 OK / 24 HTTP 404 / 9 sem URL) |
-| **F** | Carga no SQLite (upsert + log) | ⏳ Pendente | `data/institucional.db` (atualizado) |
-| **G** | Diagrama Mermaid | ⏳ Pendente | `docs/organograma.md` |
-| **H** | Notas Obsidian bidirecionais | ⏳ Pendente | vault: `10-conhecimento/secretarias/` |
+| **E2** | Scraping URLs alternativas (30 órgãos) | ✅ Concluída | `data/scraping_results.json` (43 OK / 4 sem dados / total 47) |
+| **F** | Carga no SQLite (upsert + log) | ✅ Concluída | `data/institucional.db` (43 atualizados, 397 unidades internas) |
+| **G** | Diagrama Mermaid | ✅ Concluída | `docs/organograma.md` (72 nós, 71 arestas) |
+| **H** | Notas Obsidian bidirecionais | ✅ Concluída | vault: `10-conhecimento/secretarias/` (47 notas + índice) |
 
 ---
 
@@ -216,12 +223,13 @@ GOVERNADORIA DO ESTADO
 
 ## 10. Próximos Passos
 
-| # | Fase | Ação | Dependência |
-|---|------|------|-------------|
-| 1 | **E** | Scraping em lote — 38 URLs | ✅ Seletores validados |
-| 2 | **F** | Upsert SQLite + estrutura_interna | Fase E |
-| 3 | **G** | Gerar Mermaid de organograma.md | Fase A |
-| 4 | **H** | Gerar notas Obsidian bidirecionais | Fase F |
+**Pipeline completo.** Todas as fases (A–H) concluídas em 2026-05-27.
+
+Melhorias opcionais:
+- Corrigir extração de secretário para PMMS, MSGAS, SECOM (dado incorreto extraído)
+- Resolver SSL da UEMS (certificado inválido) para obter dados
+- Buscar URL institucional para AGESUL (HTTP 404 em ambas as tentativas)
+- Configurar atualização periódica do scraping (dados mudam com trocas de secretários)
 
 ---
 
